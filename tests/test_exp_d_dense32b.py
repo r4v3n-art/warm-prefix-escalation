@@ -1,6 +1,8 @@
 from types import SimpleNamespace
 import json
 
+import pytest
+
 from experiments.paper3.exp_d_dense32b_mlx import ROOT, frozen_thresholds, rich_stub
 
 
@@ -20,6 +22,8 @@ def test_traceback_keeps_diagnostic_not_source():
     assert len(rich_stub(CharTokenizer(),v,source))<=300
 
 
+@pytest.mark.skipif(not (ROOT / "exp_c_closed_loop_mlx.json").is_file(),
+                    reason="requires the undistributed historical receipt exp_c_closed_loop_mlx.json")
 def test_exact_frozen_folds():
     c=json.loads((ROOT/"exp_c_closed_loop_mlx.json").read_text())
     assign=frozen_thresholds(c)

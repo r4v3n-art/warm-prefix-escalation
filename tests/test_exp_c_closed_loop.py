@@ -1,8 +1,12 @@
 import json
 
+import pytest
+
 from experiments.paper3.exp_c_closed_loop_mlx import ROOT, calibrate, crosses
 
 
+@pytest.mark.skipif(not (ROOT / "exp_a_capability_probe_mlx.json").is_file(),
+                    reason="requires the undistributed historical receipt exp_a_capability_probe_mlx.json")
 def test_training_folds_and_live_crossing():
     source = json.loads((ROOT/"exp_a_capability_probe_mlx.json").read_text())
     assignments, thresholds = calibrate(source)

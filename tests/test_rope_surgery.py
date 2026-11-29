@@ -1,5 +1,6 @@
 import pytest
-import torch
+torch = pytest.importorskip("torch", reason="optional PyTorch RoPE backend")
+pytest.importorskip("transformers", reason="optional PyTorch RoPE backend")
 from transformers import Qwen3Config, Qwen3ForCausalLM
 from transformers.models.qwen3.modeling_qwen3 import Qwen3RotaryEmbedding
 

@@ -73,3 +73,45 @@ Run `bash paper/build.sh` from the repository root. See the [manuscript build no
 Use [CITATION.cff](CITATION.cff) to cite the manuscript or code artifact.
 
 The original code, scripts, and build configuration are licensed under [Apache 2.0](LICENSE). The manuscript source and PDF are licensed under [CC BY 4.0](paper/LICENSE.md). Third-party material remains under its own terms; these licenses do not grant permission to redistribute third-party content embedded in archived benchmark data or traces.
+
+## v2 paired E2 protocol
+
+The archived E2 tables are unchanged. The v2 harness adds a matched direct
+32B repair control and an isolated hidden test suite that is never used to
+route work or supply feedback. A direct repair gets one retry after a public
+failure with the same maximum 300-token normalized public traceback used by
+the hybrid. The warm raw arm sends the local draft and public failure log.
+Across arms, each public pass is based on six checks; the selected final
+answer is then graded against ten separate hidden checks. These held-out
+checks are public to reviewers; the harness keeps them out of all prompts,
+gates, and candidate selection.
+
+    scratch="$(mktemp -d)"
+    python3 -m experiments.paper3.exp_e2_8b_to_32b_runtime --smoke --seeds 1 --output "$scratch/smoke.jsonl"
+
+The command produces eight clearly marked **synthetic** routing rows for two
+tasks and seed 42. It uses no GPU, Docker, or model calls, and the rows are not
+benchmark evidence. Add `--real-verifier` to that command (with a new output
+path) to execute both suites on the scripted candidates in offline Docker.
+Set `PAPER3_VALIDATE_REFERENCES=1` when running
+`python -m pytest tests/test_e2_hidden_fixtures.py` to verify all 240 public and
+400 held-out cases against their references. Both require the verifier image
+and Python dependencies in the [quickstart](docs/quickstart.md). In an MLX-only
+environment the optional PyTorch RoPE tests skip; the archived C/D fold tests
+skip only when their original receipts are absent.
+
+The live path requires the dedicated 8B endpoint, pinned
+reviewer dense cache and network-isolated verifier from the quickstart, plus
+explicit `--live --reviewer-cache ... --small-url ... --dedicated-small-endpoint`.
+It runs serially (`concurrency=1`), with `--seeds 3` selecting seeds 42, 43 and
+44, temperature 0.2, and 1,024 generation tokens per call. Receipts contain
+scores and timing/usage only, not generated code or hidden test output.
+Costs are API-equivalent, not charges. See the [analysis guide](analysis/README.md)
+for paired tests, task-cluster intervals, and PDF/PNG figures. This branch has
+no live v2 benchmark results.
+
+The [v2 numeric E3 replay projection](evidence/other-comparisons.json)
+fills a missing public evidence projection without rerunning inference:
+schema-only checks accepted three wrong answers at each recorded load
+level; schema plus source checks accepted none on these fixtures. It is
+not evidence of general production extraction accuracy.
