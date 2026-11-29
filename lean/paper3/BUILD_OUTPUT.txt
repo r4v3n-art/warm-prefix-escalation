@@ -1,0 +1,14 @@
+ℹ [2/4] Replayed EscalationLadder
+info: EscalationLadder.lean:154:0: 'EscalationLadder.smallFirst_beats_largeOnly_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EscalationLadder.lean:155:0: 'EscalationLadder.smallFirst_with_delta_beats_largeOnly_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EscalationLadder.lean:156:0: 'EscalationLadder.smallFirst_zero_solve_never_beats_largeOnly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: EscalationLadder.lean:157:0: 'EscalationLadder.moe_active_param_trap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EscalationLadder.lean:158:0: 'EscalationLadder.warmHandoff_savings' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EscalationLadder.lean:159:0: 'EscalationLadder.earlyAbort_beats_fullSmall_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EscalationLadder.lean:160:0: 'EscalationLadder.zero_fp_pass_strict_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EscalationLadder.lean:161:0: 'EscalationLadder.selectivePromotion_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EscalationLadder.lean:162:0: 'EscalationLadder.experimentC_sparse_latency_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EscalationLadder.lean:163:0: 'EscalationLadder.experimentD_dense_easy_latency_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4 jobs).

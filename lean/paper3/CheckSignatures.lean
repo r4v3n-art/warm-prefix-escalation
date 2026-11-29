@@ -1,0 +1,12 @@
+import EscalationLadder
+open EscalationLadder
+#check smallFirst_beats_largeOnly_iff
+#check smallFirst_with_delta_beats_largeOnly_iff
+#check smallFirst_zero_solve_never_beats_largeOnly
+#check moe_active_param_trap
+#check warmHandoff_savings
+#check earlyAbort_beats_fullSmall_iff
+#check zero_fp_pass_strict_win
+#check selectivePromotion_dominates
+#print axioms smallFirst_with_delta_beats_largeOnly_iff
+#print axioms smallFirst_zero_solve_never_beats_largeOnly

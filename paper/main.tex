@@ -1,0 +1,187 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array,xcolor,hyperref,microtype}
+\setlength{\emergencystretch}{2em}
+\definecolor{accent}{HTML}{1E3A5F}
+\hypersetup{colorlinks=true,linkcolor=accent,urlcolor=accent,citecolor=accent,pdftitle={Warm-Prefix Rollback and Traceback-Only Escalation for Verifiable Long-Context Coding Agents},pdfauthor={Christopher J. Bordeleau}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\title{Warm-Prefix Rollback and Traceback-Only Escalation for Verifiable Long-Context Coding Agents}
+\author{Christopher J. Bordeleau\\
+\small Independent Researcher\\
+\small \texttt{r@r4v3n.art}}
+\date{November 28, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We investigate whether an inference ladder can use available local compute while preserving the task success of a direct large-model baseline and reducing expensive-tier demand. Raw transcript replay can enlarge the uncached suffix even when the static prefix remains warm, and an incorrect draft can bias the large model in either direction. We evaluate model-specific warm-prefix caches, local trailing KV rollback, and verifier-guided selective handoffs on 40 Python tasks with 240 public tests and an 8,176-token static prefix. On an 8B CUDA to dense 32B MLX ladder, the hybrid retained every direct 32B solve, solved 19/40 rather than 16/40, and avoided 14/40 dense calls. At concurrency one it used 24\% less dense active time, 11.5\% less combined memory-time, and 25.2\% less API-equivalent spend, with essentially unchanged mean wall time. At concurrency four dense memory-time fell 16.9\% and mean wall time fell 19.8\%, but p95 wall time increased at both concurrency levels. These are measurements on a self-hosted testbed, not cloud billing or total-energy measurements. In a separate mixed-workload pilot the adaptive router retained all direct passes while reducing dense calls by 28--31\%. An offline extraction replay found that schema-only checks can admit wrong answers. Lean~4 checks the algebraic cost boundaries over exact rationals.
+\end{abstract}
+
+\section{Introduction}
+Long-context coding sessions repeatedly reuse repositories, tool descriptions, and system instructions. A verified local answer can avoid large-tier prefill and decode, but an unsuccessful local attempt adds cost to a request that still escalates. Naive escalation has two separable penalties: cold replay of a static prefix, and extra uncached suffix tokens for a failed draft and verifier output. A failed draft can also steer the larger model toward either a useful repair or an unproductive interpretation.
+
+The protocol keeps a separate warm cache for each model, never transfers KV tensors across models, and makes the task-specific suffix the handoff boundary. Our evaluation includes an exact cache rollback check, a warm raw-replay control, paired task outcomes, and an analytical break-even model. The principal comparison is expensive-tier resource use at similar measured success; lower mean latency is not required and does not substitute for checking tail latency.
+
+Search discipline within one tier is the subject of the companion verified-guards study~\cite{bordeleau2026guards}. Here a verifier is an acceptance and routing signal; we do not claim prevention of repeated single-agent failures.
+
+
+\section{Related Work}
+\paragraph{Cascades and edge routing.}
+FrugalGPT learns when to accept a cheaper model's answer or continue a cascade, while RouteLLM learns to select a strong or weak model from preference data~\cite{chen2024frugalgpt,ong2025routellm}. Hybrid LLM explicitly studies quality-aware routing between smaller edge models and larger cloud models~\cite{ding2024hybrid}. AutoMix~\cite{aggarwal2024automix} checks a small model's answer with few-shot self-verification and routes under uncertainty. We instead execute public checks on the draft and use their results to decide both whether to escalate and what text to pass to the warm large tier. The warm-direct and warm-raw controls separate whether an expensive call is needed from how much new context it processes when called.
+
+\paragraph{Reuse and rollback.}
+Prompt Cache precomputes reusable attention modules, and SGLang's RadixAttention shares KV states across requests with common prefixes~\cite{gim2024promptcache,zheng2024sglang}. We use established prefix reuse as a serving primitive, not as a new cache design. Each tier builds its own cache; the protocol sends only text and does not learn a cross-model KV translation as in Li et al.~\cite{li2026crossmodelkv}. Our rollback test compares the surviving prompt with a fresh causal evaluation of that same prompt. This differs from speculative decoding, which verifies draft tokens against a target model to accelerate sampling from the target distribution~\cite{leviathan2023speculative}. Our verifier accepts or rejects task outputs, so the routing and handoff policy can change the resulting answers.
+
+\paragraph{Execution feedback and stopping.}
+Self-Debugging uses execution results to guide revision~\cite{chen2024selfdebug}. Our question is which verified evidence to retain when a \emph{different} model takes over. DeepConf uses windows of token confidence to stop unpromising reasoning traces in test-time sampling~\cite{fu2025deepconf}. Our gate instead thresholds a rolling top-two logit margin to route a single coding attempt to another tier. Its threshold is calibrated and our evaluation does not establish out-of-cohort performance.
+
+\section{Formal Cost Model}
+The module \texttt{lean/paper3/EscalationLadder.lean} uses Lean 4.36.0, \texttt{Std}, exact \texttt{Rat}, and no custom axioms. The following algebra is also valid over the reals; the checked implementation uses rationals. For a shared direct large-tier cost $c_2$, let $c_1$ be mean small-stage cost, $p_1$ the local acceptance probability, and $\Delta$ the conditional per-escalation increment over the direct large path. Negative $\Delta$ denotes a saving.
+\begin{theorem}[Signed handoff overhead]\label{thm:delta}
+\[
+c_1+(1-p_1)(c_2+\Delta)<c_2
+\quad\Longleftrightarrow\quad
+c_1+(1-p_1)\Delta<p_1c_2.
+\]
+\end{theorem}
+The Lean forms are \path{smallFirst_beats_largeOnly_iff} and its expanded alias \path{smallFirst_with_delta_beats_largeOnly_iff}. The zero-delta specialization yields the break-even test $c_1<p_1c_2$. The module also includes warm-vs.-cold replay, early-abort cost, and selective-handoff laws with explicit assumptions about the signs of the costs and transfer effects.
+
+If direct costs depend on task difficulty, the empirical decomposition is more specific. Let $D(x)$ denote the direct large-tier cost for task $x$, $S(x)$ the small-stage cost, $H(x)$ the cost after escalation, and $K$ the indicator that the small tier keeps the task. Then
+\[
+\mathbb{E}[L_{\rm hybrid}-D]
+ =\mathbb{E}[S]+\mathbb{E}[(1-K)(H-D)]-\mathbb{E}[KD].
+\]
+For E2, the last term uses the direct costs of the tasks actually kept on the small tier. Replacing it by the acceptance rate times an unconditional large-tier mean can overstate savings. With concurrency four the decomposition is descriptive of paired measurements because routes and queueing differ across arms.
+\begin{corollary}[Zero-solve boundary]\label{cor:zero}
+When $p_1=0$, $c_1>0$ and $\Delta\ge 0$, small-first cannot reduce cost relative to direct large-tier execution.
+\end{corollary}
+The checked name is \path{smallFirst_zero_solve_never_beats_largeOnly}. A near-zero nonzero solve rate is not an impossibility theorem; it must be evaluated by the break-even condition.
+
+\section{Protocol}
+\subsection{Static Prefix and Local Rollback}
+Place stable instructions and repository material first, task state and verification feedback last. Preserve the exact token prefix and cache identity for each model, including the chat template, and verify cache reuse with server receipts where available. The benchmark uses a frozen synthetic notebook prefix rather than a production repository trace. In local MLX trials, C2 trims the task suffix back to the saved prefix offset; E2's smoke check verifies that reappending a task yields bit-identical next-token logits. The 8B server separately reuses its own prefix across requests. A later suffix does not by itself invalidate cached prefix tokens.
+
+\subsection{Handoff and Optional Early Abort}
+\texttt{large\_only} uses a warm direct call. Cold raw replay and warm raw replay both carry draft plus normalized verifier logs, but differ in whether they re-prefill the static context. The hybrid retains verified full passes, sends only normalized public-test tracebacks capped at 300 tokens on partial progress (3--5/6 tests), and uses a clean warm task prompt on dead ends (0--2/6). This is a tested policy, not an assumption that every raw draft hurts.
+
+The optional early gate watches a 32-token sliding window of top-two logit margins in the first 64 emitted tokens. It fits no classifier weights but does calibrate thresholds. Experiment A selected the feature on the study cohort; Experiment C applies training-fold-only cutoffs to held-out tasks. E2 deliberately uses no early abort.
+
+\section{Evaluation}
+\subsection{Setup and Accounting}
+The tested models are dense and sparse members of the Qwen3 family~\cite{yang2025qwen3}; exact checkpoint revisions are listed in the artifact repository. The core suite has 40 tasks with 6 deterministic public \texttt{pytest} tests per task and a pinned 8,176-token prefix. Generated Python runs only in an isolated, network-disabled verifier. Benchmarks span Apple M4 Max MLX and a private CUDA server. Warm steady-state measurements exclude cache setup; cache costs must be accounted for separately when sessions are short. Resource integrals use observed occupancy and sampled memory, not CUDA kernel counters. At concurrent load we count overlapping upstream intervals once and attribute the time across active requests. Warm cache setup and one-time model loads sit outside trial timing, including the recorded 47.5-second dense cold prefill in D. E2 prices the 8B tier at zero only in the API-equivalent ledger; its physical compute and memory are measured separately. The simulation bills uncached input at \$1, cached input at \$0.10, and output at \$3 per million tokens; it does not measure hosted prices. There were no hosted calls in E2.
+
+\subsection{Capability and Early Abort (A and C)}
+The best reported early margin feature reached AUROC 0.781 for dead ends, versus 0.653 for the best prefill hidden-state probe on that target. In C's live loop the gate caught 12/15 dead ends, aborted five partial drafts and no full passes (0/8), and fired at median token 45. Compared with the same promotion policy without early abort, mean end-to-end time fell from 9.61 to 7.50 seconds with the same 15 solves. Direct sparse 30B-A3B was still faster (5.21 seconds) and solved 16/40. Its measured direct cost of 5.205 seconds exceeds the small-stage reference of 3.636 seconds, so the simpler sufficient obstruction $c_2\le c_1$ is not the right empirical explanation. With only 8/40 local solves, even the zero-overhead plug-in misses the general break-even condition.
+
+\subsection{Handoff Content and Cold Replay (B, B-v2, D)}
+In B-v2 on the legacy subset, compact-only feedback reduced test passes on the four partial drafts from 18/24 clean to 16/24; draft plus compact feedback raised them to 20/24. Selective promotion adds a solve on that cohort, but the results do not establish that every verified payload has positive transfer on partial drafts.
+
+Dense 32B experiment D measured 56.11 seconds mean prefill under cold raw replay versus 1.64 seconds with a warm prefix and traceback-only handoff, and 64.02 versus 17.19 seconds end to end. Those comparisons change both cache state and handoff payload, so they do not measure a cache-only effect or FLOPs. The warm traceback arm solved 18/40 versus 16/40 for warm direct 32B, with 0.76 seconds higher mean wall time overall.
+
+\subsection{Forward Networked Ladder (E1)}
+With local 4B and upstream 8B, direct 8B, warm raw replay, and hybrid solved 14/40, 12/40, and 15/40 at both concurrency settings. All scored upstream requests covered the entire static prefix. The longer raw suffix lowered whole-input cache percentage; it did not bust the cache. Hybrid shortened wall time versus warm raw replay but not versus direct 8B. A reverse 4B CUDA to dense 32B MLX control changes the model pair and backend, rather than providing a direction-only ablation. Its refit margin gate aborted seven tasks per sweep (three dead ends and four partial drafts, no full passes relative to the serial small-tier baseline). Direct 32B, warm raw replay, and early-abort hybrid solved 16, 18, and 15 tasks at $c=1$, and 16, 20, and 15 at $c=4$.
+
+\subsection{Dense Gap: 8B CUDA to Resident 32B MLX (E2)}
+The 8B tier kept 14/40 tasks and escalated 26/40 at both concurrency levels (Tables~\ref{tab:e2c1} and~\ref{tab:e2c4}). Standalone solve overlap was 13 both, one 8B-only, three 32B-only, and 23 neither. The hybrid retained all three direct 32B rescues and all 14 small-tier passes, and added two solves missed by both direct arms. Warm raw replay solved 21/40, but missed one direct 32B rescue.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{E2 at concurrency one, with total memory-time. Costs are API-equivalent, not charges.}
+\label{tab:e2c1}
+\begin{tabular}{lrrrrrr}
+\toprule
+Policy & Solves & Tests & Mean s & P95 s & GB$\cdot$s & \$/1k \\
+\midrule
+\input{table-e2-c1}
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{E2 at concurrency four. Memory-time is for the 32B tier only: some 8B samples are absent.}
+\label{tab:e2c4}
+\begin{tabular}{lrrrrrr}
+\toprule
+Policy & Solves & Tests & Mean s & P95 s & 32B GB$\cdot$s & \$/1k \\
+\midrule
+\input{table-e2-c4}
+\end{tabular}
+\end{table}
+
+At concurrency one, the hybrid's 3.917 seconds of small-stage spend per task was nearly offset by 2.893 seconds of avoided direct work and 1.044 seconds of savings on the escalated path (net $-0.019$ seconds per task). This is a mean near-tie, not a reliable speedup. At concurrency four, observed throughput rose 10.8\%, but this is a result for a serialized Mac endpoint under this workload rather than a datacenter serving claim. Nearest-rank p95 wall increased from 30.95 to 40.30 seconds at concurrency one and from 102.68 to 106.55 seconds at concurrency four.
+
+On escalations at concurrency one the raw arm prefills 817.5 delta tokens in 5.59 seconds versus 195.8 in 1.49 seconds for the hybrid. The differing suffixes also change generation and task outcomes. At concurrency four, first-output drift relative to the same-concurrency standalone 8B baseline affected 16/40 raw and 21/40 hybrid trials; final solve counts were unchanged across concurrency. Some upstream power and memory samples were missing, and no combined energy result is claimed.
+
+The hybrid reduced expensive-tier active time per task by 24\% at $c=1$ and 17\% at $c=4$. The paired route audit also shows why the raw arm should remain a control. At $c=1$, among 14 tasks the hybrid routed clean, raw replay solved 4 and the hybrid solved 1; all 14 clean generations matched direct 32B token hashes. Among 12 traceback routes the hybrid solved 4 versus raw replay's 3. These are conditional comparisons on realized routes, not evidence that draft length alone causes the score difference.
+
+\subsection{Mixed workloads: verify or bypass (E3)}
+E3 ran 288 trials across 36 tasks, with 12 each from coding, structured extraction, and open-ended writing. Each tier uses its own model-specific cache of the same 8,176-token neutral notebook prefix. The adaptive arm tries 8B for coding and extraction, retaining passes and escalating clean on failures. For writing it bypasses 8B. The forced-first control attempts writing on 8B but discards it because there is no reliable acceptance gate. Quality for writing means explicit factual and format constraints, not human-rated usefulness or prose quality.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{E3 mixed workload. Active time averages over all 36 tasks, including those that never invoke 32B.}
+\label{tab:e3}
+\begin{tabular}{rlrrrrr}
+\toprule
+$c$ & Policy & Passes & 32B calls & 32B active s & P95 s & \$/1k\\
+\midrule
+\input{table-e3}
+\end{tabular}
+\end{table}
+
+In Table~\ref{tab:e3}, adaptive preserved every direct pass at both concurrency levels; it added one on the concurrent coding cohort, where independent 8B requests can drift with batching. Bypassed writing produced identical answers to direct 32B on all 12 prompts at each concurrency. Neither comparison proves the smaller model can safely handle arbitrary writing. Sequential adaptive p95 rose; concurrent p95 fell in this load shape. The concurrent result includes head-of-line effects from the serialized large tier.
+
+The live extraction gate used exact reference values. To test a weaker check without new model calls, an offline replay first examined strict schema, then added deterministic checks grounded in the source text. Both used frozen standalone outputs. Schema-only accepted 10/12, including three wrong answers and two that displaced a correct direct answer. Schema plus source accepted 6/12 with no wrong accepts and one unnecessary escalation. These results were the same at both concurrency settings. The replay is limited to these fixtures and does not measure concurrency or validate a general production extractor.
+
+\section{Scope and Deployment}
+A cheap, meaningful verifier is the strongest justification for local-first execution. Without acceptance evidence, a router can go directly to the expensive tier instead of paying for an unused local attempt. Greenfield architecture and open-ended writing need different acceptance signals. Type checking, schema validation, and API contract tests can provide useful diagnostics, but are not interchangeable with semantic correctness. The separate E3 pilot tests verify-or-bypass across coding, typed extraction, and open-ended writing; its exact-reference extraction gate is not a general production oracle. Blind writing artifacts are provided for qualitative follow-up.
+
+The measured effect is for Qwen models, fixed suites, synthetic prefixes, and these two machines. Paired retained solves on this cohort do not establish statistical non-inferiority on future tasks. It does not establish accuracy on hidden tests, cross-family generality, a benefit from enabling early abort in E2, or any vendor-specific cloud discount. Evaluate a production deployment against warm direct execution using paired task success, billed expensive-tier resources, local compute added, and p95 latency as a guardrail.
+
+\appendix
+\section{C2 exactness under repeated branches}\label{app:c2}
+This appendix tests the rollback primitive independently of routing. Ten synthetic state-tracking tasks each run four rejected branches, each with a fixed 32-token probe. The 16k setting uses 4,096 tokens per branch and the 32k setting uses 8,192. Mode A keeps the branches, C2 trims each rejected suffix and appends a verified stub, and Oracle prefills only the surviving prefix, stubs, and final query. The oracle and C2 final token IDs match exactly. The locally pinned Qwen3-Coder-30B-A3B MLX model is identical across modes.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Multi-branch rollback, comparison to the clean oracle. The ratio uses total end-to-end times across the paired tasks.}
+\label{tab:c2}
+\begin{tabular}{lrrrr}
+\toprule
+Depth & C2 exact logits & A exact logits & C2 joint solves & A/C2 time\\
+\midrule
+\input{table-c2}
+\end{tabular}
+\end{table}
+
+In Table~\ref{tab:c2}, C2 also matched the oracle's greedy output and had zero first-token KL on all ten tasks at each depth. Joint task success was only 4/10 for both C2 and Oracle, so cache correctness does not imply solver correctness. The time ratio includes branch prefill and probes, rollback and stubs, and the final response, but excludes model load, scoring, and teardown. Trimming bounds the logical attention length and need not deallocate backing buffers. These are synthetic microbenchmarks, not an end-to-end claim for the multi-tier ladder.
+
+\section{Reproducibility and evidence checksums}
+The public repository contains source, benchmark fixtures, numeric projections sufficient to regenerate the comparison tables, Lean 4 build evidence, and SHA-256 manifests. Raw model outputs, transcripts, weights, and warm cache tensors are not distributed. The table generator reads the public projections without inference. Table~\ref{tab:hash} preserves the original evidence hashes as provenance, distinct from the public artifacts' checksums. Exact Lean declarations and axiom reports accompany the proof.
+
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Original SHA-256 provenance for the Lean source and archived benchmark evidence.}
+\label{tab:hash}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Evidence & SHA-256\\
+\midrule
+\input{table-checksums}
+\end{tabular}
+\end{table}
+
+\clearpage
+\begingroup
+\small
+\bibliographystyle{plain}
+\bibliography{references}
+\endgroup
+\end{document}

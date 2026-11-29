@@ -1,0 +1,27 @@
+EscalationLadder.smallFirst_beats_largeOnly_iff (p₁ c₁ c₂ δ : Rat) :
+  smallFirst p₁ c₁ c₂ δ < largeOnly c₂ ↔ c₁ + (1 - p₁) * δ < p₁ * c₂
+EscalationLadder.smallFirst_with_delta_beats_largeOnly_iff (c₁ c₂ p₁ δ : Rat) :
+  c₁ + (1 - p₁) * (c₂ + δ) < c₂ ↔ c₁ + (1 - p₁) * δ < p₁ * c₂
+EscalationLadder.smallFirst_zero_solve_never_beats_largeOnly (c₁ c₂ δ : Rat) (hc₁ : 0 < c₁) (hδ : 0 ≤ δ) :
+  ¬c₁ + (1 - 0) * (c₂ + δ) < c₂
+EscalationLadder.moe_active_param_trap (p₁ c₁ c₂ δ : Rat) (hp : p₁ ≤ 1) (hc₂ : 0 ≤ c₂) (hδ : 0 ≤ δ) (h : c₂ ≤ c₁) :
+  largeOnly c₂ ≤ smallFirst p₁ c₁ c₂ δ
+EscalationLadder.warmHandoff_savings (shared e cold warm : Rat) (he : 0 < e) (h : warm < cold) :
+  replayLatency shared e cold - replayLatency shared e warm = e * (cold - warm) ∧
+    0 < replayLatency shared e cold - replayLatency shared e warm
+EscalationLadder.earlyAbort_beats_fullSmall_iff (shared c₁ cAbort d tpr fpr penalty : Rat) :
+  earlyAbortCost shared c₁ cAbort d tpr fpr penalty < fullSmall shared c₁ ↔
+    (1 - d) * fpr * (penalty - (c₁ - cAbort)) < d * tpr * (c₁ - cAbort)
+EscalationLadder.zero_fp_pass_strict_win
+  (shared c₁ cAbort d tpr qPartial fprPartial partialPenalty qPass passPenalty : Rat) (hd : 0 < d) (ht : 0 < tpr)
+  (hc : cAbort < c₁) (hq : 0 ≤ qPartial) (hf : 0 ≤ fprPartial) (hpen : partialPenalty ≤ c₁ - cAbort) :
+  splitEarlyCost shared c₁ cAbort d tpr qPartial fprPartial partialPenalty qPass 0 passPenalty < fullSmall shared c₁
+EscalationLadder.selectivePromotion_dominates (a₀ qPart qDead gain primeLoss : Rat) (hqPart : 0 < qPart)
+  (hqDead : 0 < qDead) (hgain : 0 < gain) (hloss : 0 < primeLoss) :
+  alwaysStubAccuracy a₀ qPart gain qDead primeLoss < selectiveAccuracy a₀ qPart gain ∧
+    cleanAccuracy a₀ < selectiveAccuracy a₀ qPart gain ∧
+      selectiveAccuracy a₀ qPart gain - alwaysStubAccuracy a₀ qPart gain qDead primeLoss = qDead * primeLoss
+'EscalationLadder.smallFirst_with_delta_beats_largeOnly_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EscalationLadder.smallFirst_zero_solve_never_beats_largeOnly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

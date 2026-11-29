@@ -1,0 +1,10 @@
+# Experiment runtime on Apple Silicon; no Torch dependency for the MLX entry points.
+mlx==0.32.5
+mlx-lm==0.32.2
+numpy==2.5.5
+pytest==9.2.0
+# Cache serialization and tokenizer stack used by the reviewer smoke.
+huggingface-hub==2.5.0
+safetensors==0.8.0
+tokenizers==0.23.3
+transformers==5.24.1

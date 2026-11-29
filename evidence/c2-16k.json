@@ -1,0 +1,16 @@
+{
+  "speedup": {
+    "ratio_of_totals": 1.602182847320763
+  },
+  "summary": {
+    "A": {
+      "bit_identical_logits": 0
+    },
+    "C2": {
+      "bit_identical_logits": 10,
+      "joint_success": 4,
+      "oracle_sha_match": 10,
+      "output_match": 10
+    }
+  }
+}
