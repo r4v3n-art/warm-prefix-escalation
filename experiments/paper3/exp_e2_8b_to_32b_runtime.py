@@ -378,6 +378,11 @@ async def run(args,executor):
 
 
 def main():
+    import sys
+    if {"--smoke","--seeds","--dry-run","--live","--real-verifier"}.intersection(
+            flag.split("=",1)[0] for flag in sys.argv[1:]):
+        from experiments.paper3.exp_e2_v2 import main as main_v2
+        return main_v2()
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--small-url",required=True)
     p.add_argument("--small-model",default="qwen3-8b-q4km")

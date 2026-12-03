@@ -17,4 +17,5 @@ if [[ "${1:-}" != --checksums-only ]]; then
   cd lean/paper3
   lake build
   lake env lean CheckSignatures.lean
+  if [[ -f E2V2Budgets.lean ]]; then lake env lean E2V2Budgets.lean; fi
 fi

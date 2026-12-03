@@ -1,0 +1,480 @@
+{"arm": "direct_32b", "call_outer_s": [10.325733584002592], "public_verifier_s": [0.5934090829687193], "seed": 42, "task_id": "interval-merger"}
+{"arm": "direct_32b_repair", "call_outer_s": [10.238121666945517], "public_verifier_s": [0.5256899170344695], "seed": 42, "task_id": "interval-merger"}
+{"arm": "hybrid_traceback", "call_outer_s": [36.36444258398842], "public_verifier_s": [0.5149465840077028], "seed": 42, "task_id": "interval-merger"}
+{"arm": "warm_raw", "call_outer_s": [36.41155320801772], "public_verifier_s": [0.49360399995930493], "seed": 42, "task_id": "interval-merger"}
+{"arm": "direct_32b_repair", "call_outer_s": [11.450356249930337], "public_verifier_s": [0.5310999170178548], "seed": 43, "task_id": "interval-merger"}
+{"arm": "hybrid_traceback", "call_outer_s": [36.5592957920162, 12.807920665945858], "public_verifier_s": [0.5242079159943387, 0.5526124170282856], "seed": 43, "task_id": "interval-merger"}
+{"arm": "warm_raw", "call_outer_s": [36.603063874994405, 11.661993624991737], "public_verifier_s": [0.5332900839857757, 0.598379333037883], "seed": 43, "task_id": "interval-merger"}
+{"arm": "direct_32b", "call_outer_s": [11.501552541041747], "public_verifier_s": [0.5251901670126244], "seed": 43, "task_id": "interval-merger"}
+{"arm": "hybrid_traceback", "call_outer_s": [49.204400750109926], "public_verifier_s": [0.5361516249831766], "seed": 44, "task_id": "interval-merger"}
+{"arm": "warm_raw", "call_outer_s": [49.32270250003785], "public_verifier_s": [0.51893108303193], "seed": 44, "task_id": "interval-merger"}
+{"arm": "direct_32b", "call_outer_s": [11.070383666898124], "public_verifier_s": [0.5476541249081492], "seed": 44, "task_id": "interval-merger"}
+{"arm": "direct_32b_repair", "call_outer_s": [11.078456499963067], "public_verifier_s": [0.5277720000594854], "seed": 44, "task_id": "interval-merger"}
+{"arm": "direct_32b_repair", "call_outer_s": [31.910413083038293], "public_verifier_s": [0.5402819580631331], "seed": 42, "task_id": "lru-ttl"}
+{"arm": "hybrid_traceback", "call_outer_s": [108.0629863749491, 31.324396833078936], "public_verifier_s": [0.0022372090024873614, 0.5810357499867678], "seed": 42, "task_id": "lru-ttl"}
+{"arm": "warm_raw", "call_outer_s": [96.82039733300917, 32.27647979196627], "public_verifier_s": [0.0012644169619306922, 0.6445760829374194], "seed": 42, "task_id": "lru-ttl"}
+{"arm": "direct_32b", "call_outer_s": [32.43556054204237], "public_verifier_s": [0.6478935830527917], "seed": 42, "task_id": "lru-ttl"}
+{"arm": "hybrid_traceback", "call_outer_s": [101.77932129206602, 23.52673749998212], "public_verifier_s": [0.5794777499977499, 0.5506462081102654], "seed": 43, "task_id": "lru-ttl"}
+{"arm": "warm_raw", "call_outer_s": [101.6159096249612, 33.82399850001093], "public_verifier_s": [0.5389197079930454, 0.606570125091821], "seed": 43, "task_id": "lru-ttl"}
+{"arm": "direct_32b", "call_outer_s": [24.019041291903704], "public_verifier_s": [0.6189023749902844], "seed": 43, "task_id": "lru-ttl"}
+{"arm": "direct_32b_repair", "call_outer_s": [24.230260292068124, 31.254032458062284], "public_verifier_s": [0.6227749579120427, 0.5833433329826221], "seed": 43, "task_id": "lru-ttl"}
+{"arm": "warm_raw", "call_outer_s": [100.23893041699193, 37.1793240000261], "public_verifier_s": [0.5287760000210255, 0.6319702500477433], "seed": 44, "task_id": "lru-ttl"}
+{"arm": "direct_32b", "call_outer_s": [27.850639833020978], "public_verifier_s": [0.5615736671024933], "seed": 44, "task_id": "lru-ttl"}
+{"arm": "direct_32b_repair", "call_outer_s": [28.285901041002944], "public_verifier_s": [0.5482569999294356], "seed": 44, "task_id": "lru-ttl"}
+{"arm": "hybrid_traceback", "call_outer_s": [100.7853456250159, 27.08851016603876], "public_verifier_s": [0.534210916957818, 0.5484997079474851], "seed": 44, "task_id": "lru-ttl"}
+{"arm": "hybrid_traceback", "call_outer_s": [134.4881652080221, 22.560844958061352], "public_verifier_s": [0.5238978749839589, 0.5679245420033112], "seed": 42, "task_id": "minute-parser"}
+{"arm": "warm_raw", "call_outer_s": [107.58560704102274, 33.47225016693119], "public_verifier_s": [0.6166808329289779, 0.5631776249501854], "seed": 42, "task_id": "minute-parser"}
+{"arm": "direct_32b", "call_outer_s": [27.095390750095248], "public_verifier_s": [0.5792765410151333], "seed": 42, "task_id": "minute-parser"}
+{"arm": "direct_32b_repair", "call_outer_s": [27.33797933300957, 36.213085207971744], "public_verifier_s": [0.5573640840593725, 0.594067957950756], "seed": 42, "task_id": "minute-parser"}
+{"arm": "warm_raw", "call_outer_s": [94.9966451250948, 33.19489204091951], "public_verifier_s": [0.524683375027962, 0.5473950419109315], "seed": 43, "task_id": "minute-parser"}
+{"arm": "direct_32b", "call_outer_s": [23.87248933291994], "public_verifier_s": [0.6102822079556063], "seed": 43, "task_id": "minute-parser"}
+{"arm": "direct_32b_repair", "call_outer_s": [24.657445332966745, 19.582866874989122], "public_verifier_s": [0.625421250006184, 0.5659932499984279], "seed": 43, "task_id": "minute-parser"}
+{"arm": "hybrid_traceback", "call_outer_s": [95.14430591696873, 22.656698999926448], "public_verifier_s": [0.5850065830163658, 0.5830134999705479], "seed": 43, "task_id": "minute-parser"}
+{"arm": "direct_32b", "call_outer_s": [18.89259599999059], "public_verifier_s": [0.5771346249384806], "seed": 44, "task_id": "minute-parser"}
+{"arm": "direct_32b_repair", "call_outer_s": [19.31951970793307, 31.07624495809432], "public_verifier_s": [0.6252393329050392, 0.5483980000717565], "seed": 44, "task_id": "minute-parser"}
+{"arm": "hybrid_traceback", "call_outer_s": [107.66030433296692, 32.986178042017855], "public_verifier_s": [0.5299545420566574, 0.54458987491671], "seed": 44, "task_id": "minute-parser"}
+{"arm": "warm_raw", "call_outer_s": [107.79882033297326, 34.46530170796905], "public_verifier_s": [0.5754582500085235, 0.6512366670649499], "seed": 44, "task_id": "minute-parser"}
+{"arm": "warm_raw", "call_outer_s": [67.56029304198455], "public_verifier_s": [0.6038412919733673], "seed": 42, "task_id": "topological-order"}
+{"arm": "direct_32b", "call_outer_s": [15.684848499950022], "public_verifier_s": [0.5404594999272376], "seed": 42, "task_id": "topological-order"}
+{"arm": "direct_32b_repair", "call_outer_s": [15.772783249965869], "public_verifier_s": [0.5707443329738453], "seed": 42, "task_id": "topological-order"}
+{"arm": "hybrid_traceback", "call_outer_s": [57.67395116598345, 17.535899083013646], "public_verifier_s": [0.5518939170287922, 0.5460700000403449], "seed": 42, "task_id": "topological-order"}
+{"arm": "direct_32b", "call_outer_s": [15.515136750065722], "public_verifier_s": [0.567290416918695], "seed": 43, "task_id": "topological-order"}
+{"arm": "direct_32b_repair", "call_outer_s": [15.986590916989371], "public_verifier_s": [0.6013231250690296], "seed": 43, "task_id": "topological-order"}
+{"arm": "hybrid_traceback", "call_outer_s": [62.1775290829828, 15.446286667021923], "public_verifier_s": [0.5979226250201464, 0.5457773330854252], "seed": 43, "task_id": "topological-order"}
+{"arm": "warm_raw", "call_outer_s": [62.259795999969356, 20.811161249992438], "public_verifier_s": [0.5850325420033187, 0.6061997500946745], "seed": 43, "task_id": "topological-order"}
+{"arm": "direct_32b_repair", "call_outer_s": [14.907170167076401], "public_verifier_s": [0.5635421250481158], "seed": 44, "task_id": "topological-order"}
+{"arm": "hybrid_traceback", "call_outer_s": [57.72190187498927, 16.939072250039317], "public_verifier_s": [0.609297625022009, 0.5682433750480413], "seed": 44, "task_id": "topological-order"}
+{"arm": "warm_raw", "call_outer_s": [57.750632209004834, 19.787488666945137], "public_verifier_s": [0.5431766660185531, 0.5448671249905601], "seed": 44, "task_id": "topological-order"}
+{"arm": "direct_32b", "call_outer_s": [14.84460762492381], "public_verifier_s": [0.5733495840104297], "seed": 44, "task_id": "topological-order"}
+{"arm": "direct_32b", "call_outer_s": [19.54372683307156], "public_verifier_s": [0.5805447909515351], "seed": 42, "task_id": "json-pointer"}
+{"arm": "direct_32b_repair", "call_outer_s": [19.606335417018272, 24.070809166994877], "public_verifier_s": [0.5844660840230063, 0.6361654170323163], "seed": 42, "task_id": "json-pointer"}
+{"arm": "hybrid_traceback", "call_outer_s": [58.25156991707627, 19.01922545803245], "public_verifier_s": [0.5893334170104936, 0.5580866249511018], "seed": 42, "task_id": "json-pointer"}
+{"arm": "warm_raw", "call_outer_s": [54.97253616596572, 23.0397231670795], "public_verifier_s": [0.594016749993898, 0.5769319579703733], "seed": 42, "task_id": "json-pointer"}
+{"arm": "direct_32b_repair", "call_outer_s": [15.377832332975231, 12.965996208018623], "public_verifier_s": [0.54961941705551, 0.5680380830308422], "seed": 43, "task_id": "json-pointer"}
+{"arm": "hybrid_traceback", "call_outer_s": [70.27580016606953, 14.602952874964103], "public_verifier_s": [0.7603034159401432, 0.5734429580625147], "seed": 43, "task_id": "json-pointer"}
+{"arm": "warm_raw", "call_outer_s": [70.16075470892247, 21.417478208080865], "public_verifier_s": [0.5973050829488784, 0.5825592910405248], "seed": 43, "task_id": "json-pointer"}
+{"arm": "direct_32b", "call_outer_s": [15.491673709009774], "public_verifier_s": [0.595148874912411], "seed": 43, "task_id": "json-pointer"}
+{"arm": "hybrid_traceback", "call_outer_s": [64.25518208299764, 15.466096375021152], "public_verifier_s": [0.5636279999744147, 0.5598480829503387], "seed": 44, "task_id": "json-pointer"}
+{"arm": "warm_raw", "call_outer_s": [64.20551179198083, 24.00987691595219], "public_verifier_s": [0.5552161249797791, 0.6326373339397833], "seed": 44, "task_id": "json-pointer"}
+{"arm": "direct_32b", "call_outer_s": [15.730841000098735], "public_verifier_s": [0.569926124997437], "seed": 44, "task_id": "json-pointer"}
+{"arm": "direct_32b_repair", "call_outer_s": [16.38966091698967, 14.463993416982703], "public_verifier_s": [0.5859095419291407, 0.5618728341069072], "seed": 44, "task_id": "json-pointer"}
+{"arm": "direct_32b_repair", "call_outer_s": [12.702593374997377], "public_verifier_s": [0.5678731669904664], "seed": 42, "task_id": "token-bucket"}
+{"arm": "hybrid_traceback", "call_outer_s": [58.475334667018615], "public_verifier_s": [0.6032577910227701], "seed": 42, "task_id": "token-bucket"}
+{"arm": "warm_raw", "call_outer_s": [43.91708729090169], "public_verifier_s": [0.5387978749349713], "seed": 42, "task_id": "token-bucket"}
+{"arm": "direct_32b", "call_outer_s": [12.15324725001119], "public_verifier_s": [0.5766974579310045], "seed": 42, "task_id": "token-bucket"}
+{"arm": "hybrid_traceback", "call_outer_s": [43.921442084014416], "public_verifier_s": [0.5869367920095101], "seed": 43, "task_id": "token-bucket"}
+{"arm": "warm_raw", "call_outer_s": [43.863858833909035], "public_verifier_s": [0.5884836659533903], "seed": 43, "task_id": "token-bucket"}
+{"arm": "direct_32b", "call_outer_s": [12.42419799999334], "public_verifier_s": [0.6023728330619633], "seed": 43, "task_id": "token-bucket"}
+{"arm": "direct_32b_repair", "call_outer_s": [12.449888584087603], "public_verifier_s": [0.5552862919867039], "seed": 43, "task_id": "token-bucket"}
+{"arm": "warm_raw", "call_outer_s": [43.945029375026934], "public_verifier_s": [0.6146390419453382], "seed": 44, "task_id": "token-bucket"}
+{"arm": "direct_32b", "call_outer_s": [12.909879292012192], "public_verifier_s": [0.5738045410253108], "seed": 44, "task_id": "token-bucket"}
+{"arm": "direct_32b_repair", "call_outer_s": [13.002343000029214], "public_verifier_s": [0.5722209170926362], "seed": 44, "task_id": "token-bucket"}
+{"arm": "hybrid_traceback", "call_outer_s": [44.13953266700264], "public_verifier_s": [0.5459903749870136], "seed": 44, "task_id": "token-bucket"}
+{"arm": "hybrid_traceback", "call_outer_s": [82.29156866599806, 20.508909999975003], "public_verifier_s": [0.5973728749668226, 0.5968066670466214], "seed": 42, "task_id": "csv-record"}
+{"arm": "warm_raw", "call_outer_s": [80.56545308302157, 29.314860209007747], "public_verifier_s": [0.607537709060125, 0.604558749939315], "seed": 42, "task_id": "csv-record"}
+{"arm": "direct_32b", "call_outer_s": [22.970749959000386], "public_verifier_s": [0.7555881249718368], "seed": 42, "task_id": "csv-record"}
+{"arm": "direct_32b_repair", "call_outer_s": [23.562803584034555, 23.451684084022418], "public_verifier_s": [0.6439981660805643, 0.5635012920247391], "seed": 42, "task_id": "csv-record"}
+{"arm": "warm_raw", "call_outer_s": [55.94856325001456, 33.589700541924685], "public_verifier_s": [0.5960605420405045, 0.6497674999991432], "seed": 43, "task_id": "csv-record"}
+{"arm": "direct_32b", "call_outer_s": [23.670146708958782], "public_verifier_s": [0.5660988750169054], "seed": 43, "task_id": "csv-record"}
+{"arm": "direct_32b_repair", "call_outer_s": [23.811560583068058, 23.157255374942906], "public_verifier_s": [0.6055384579813108, 10.246899500023574], "seed": 43, "task_id": "csv-record"}
+{"arm": "hybrid_traceback", "call_outer_s": [55.988397707929835, 24.038573084049858], "public_verifier_s": [0.563926332979463, 0.5713939999695867], "seed": 43, "task_id": "csv-record"}
+{"arm": "direct_32b", "call_outer_s": [19.995302458992228], "public_verifier_s": [0.5653898339951411], "seed": 44, "task_id": "csv-record"}
+{"arm": "direct_32b_repair", "call_outer_s": [20.181962250033394, 14.893285457976162], "public_verifier_s": [0.5697973750066012, 0.5859014169545844], "seed": 44, "task_id": "csv-record"}
+{"arm": "hybrid_traceback", "call_outer_s": [56.135177250020206, 23.23170999996364], "public_verifier_s": [0.6370119169587269, 0.5668280411045998], "seed": 44, "task_id": "csv-record"}
+{"arm": "warm_raw", "call_outer_s": [58.27048595901579, 31.414410084020346], "public_verifier_s": [0.5948193339863792, 0.7366247500758618], "seed": 44, "task_id": "csv-record"}
+{"arm": "warm_raw", "call_outer_s": [154.42414458305575, 54.72188720898703], "public_verifier_s": [0.5978162499377504, 0.6574676670134068], "seed": 42, "task_id": "semver-order"}
+{"arm": "direct_32b", "call_outer_s": [40.01113479200285], "public_verifier_s": [0.6469774580327794], "seed": 42, "task_id": "semver-order"}
+{"arm": "direct_32b_repair", "call_outer_s": [40.37389449996408, 57.766831917106174], "public_verifier_s": [0.6505130829755217, 0.6522944170283154], "seed": 42, "task_id": "semver-order"}
+{"arm": "hybrid_traceback", "call_outer_s": [123.81325804197695, 50.55550083296839], "public_verifier_s": [0.6466425830731168, 0.641101541928947], "seed": 42, "task_id": "semver-order"}
+{"arm": "direct_32b", "call_outer_s": [34.11966600001324], "public_verifier_s": [0.6413104169769213], "seed": 43, "task_id": "semver-order"}
+{"arm": "direct_32b_repair", "call_outer_s": [33.72661466593854, 42.491499625029974], "public_verifier_s": [0.6161886249901727, 0.6545225830050185], "seed": 43, "task_id": "semver-order"}
+{"arm": "hybrid_traceback", "call_outer_s": [143.44978074997198, 32.538417665986344], "public_verifier_s": [0.606509790988639, 0.5562720838934183], "seed": 43, "task_id": "semver-order"}
+{"arm": "warm_raw", "call_outer_s": [143.65858804096933, 49.73241166595835], "public_verifier_s": [0.5922352500492707, 0.738378084031865], "seed": 43, "task_id": "semver-order"}
+{"arm": "direct_32b_repair", "call_outer_s": [55.32058474991936, 43.56520587496925], "public_verifier_s": [0.00010487507097423077, 0.6098228330956772], "seed": 44, "task_id": "semver-order"}
+{"arm": "hybrid_traceback", "call_outer_s": [118.34086529200431, 54.45760120800696], "public_verifier_s": [0.6192073749843985, 0.00010220799595117569], "seed": 44, "task_id": "semver-order"}
+{"arm": "warm_raw", "call_outer_s": [117.98546391690616, 50.45545891695656], "public_verifier_s": [0.6078165420331061, 0.6629325830144808], "seed": 44, "task_id": "semver-order"}
+{"arm": "direct_32b", "call_outer_s": [55.939903749967925], "public_verifier_s": [9.68750100582838e-05], "seed": 44, "task_id": "semver-order"}
+{"arm": "direct_32b", "call_outer_s": [26.3933205420617], "public_verifier_s": [0.6049758750014007], "seed": 42, "task_id": "text-patch"}
+{"arm": "direct_32b_repair", "call_outer_s": [29.53289895807393, 33.085369874956086], "public_verifier_s": [0.616327999974601, 0.6476355419727042], "seed": 42, "task_id": "text-patch"}
+{"arm": "hybrid_traceback", "call_outer_s": [64.89194775000215, 25.950685000047088], "public_verifier_s": [0.6055227919714525, 0.5566972499946132], "seed": 42, "task_id": "text-patch"}
+{"arm": "warm_raw", "call_outer_s": [49.105418500024825, 16.966451541986316], "public_verifier_s": [0.5336972499499097, 0.6075777080841362], "seed": 42, "task_id": "text-patch"}
+{"arm": "direct_32b_repair", "call_outer_s": [15.864517500041984], "public_verifier_s": [0.6436942080035806], "seed": 43, "task_id": "text-patch"}
+{"arm": "hybrid_traceback", "call_outer_s": [48.149756625061855, 16.92070620902814], "public_verifier_s": [0.6196655830135569, 0.6060635419562459], "seed": 43, "task_id": "text-patch"}
+{"arm": "warm_raw", "call_outer_s": [48.08435287501197, 19.72037370898761], "public_verifier_s": [0.6126902919495478, 0.5732444579480216], "seed": 43, "task_id": "text-patch"}
+{"arm": "direct_32b", "call_outer_s": [16.35561637498904], "public_verifier_s": [0.5986759590450674], "seed": 43, "task_id": "text-patch"}
+{"arm": "hybrid_traceback", "call_outer_s": [51.99011954199523, 19.738714292063378], "public_verifier_s": [0.5693403750192374, 0.5791884169448167], "seed": 44, "task_id": "text-patch"}
+{"arm": "warm_raw", "call_outer_s": [52.065142291015945, 23.32257929199841], "public_verifier_s": [0.6189053750131279, 0.6368787499377504], "seed": 44, "task_id": "text-patch"}
+{"arm": "direct_32b", "call_outer_s": [20.33409862499684], "public_verifier_s": [0.5836755409836769], "seed": 44, "task_id": "text-patch"}
+{"arm": "direct_32b_repair", "call_outer_s": [20.485127958934754, 18.02011445898097], "public_verifier_s": [0.5587945830775425, 0.5521297079976648], "seed": 44, "task_id": "text-patch"}
+{"arm": "direct_32b_repair", "call_outer_s": [18.314629541011527, 18.873988250037655], "public_verifier_s": [0.5573348749894649, 0.553457957925275], "seed": 42, "task_id": "rpn-evaluator"}
+{"arm": "hybrid_traceback", "call_outer_s": [118.41646037506871, 17.4946420409251], "public_verifier_s": [0.5900201669428498, 0.5709130840841681], "seed": 42, "task_id": "rpn-evaluator"}
+{"arm": "warm_raw", "call_outer_s": [62.253188125090674, 15.61770883295685], "public_verifier_s": [0.55321266700048, 0.5533755000215024], "seed": 42, "task_id": "rpn-evaluator"}
+{"arm": "direct_32b", "call_outer_s": [16.471609749947675], "public_verifier_s": [0.5753909159684554], "seed": 42, "task_id": "rpn-evaluator"}
+{"arm": "hybrid_traceback", "call_outer_s": [84.84032608394045, 17.33948954101652], "public_verifier_s": [0.6130615409929305, 0.5545061670709401], "seed": 43, "task_id": "rpn-evaluator"}
+{"arm": "warm_raw", "call_outer_s": [84.8898626670707, 16.97583420900628], "public_verifier_s": [0.5904981669737026, 0.63580158399418], "seed": 43, "task_id": "rpn-evaluator"}
+{"arm": "direct_32b", "call_outer_s": [15.952239874983206], "public_verifier_s": [0.5716581670567393], "seed": 43, "task_id": "rpn-evaluator"}
+{"arm": "direct_32b_repair", "call_outer_s": [16.561965124914423, 14.12500887492206], "public_verifier_s": [0.5844406669493765, 0.5719557920238003], "seed": 43, "task_id": "rpn-evaluator"}
+{"arm": "warm_raw", "call_outer_s": [58.47443975007627, 19.01151612494141], "public_verifier_s": [0.6144678749842569, 0.9002567919669673], "seed": 44, "task_id": "rpn-evaluator"}
+{"arm": "direct_32b", "call_outer_s": [16.763424290926196], "public_verifier_s": [1.1183790419017896], "seed": 44, "task_id": "rpn-evaluator"}
+{"arm": "direct_32b_repair", "call_outer_s": [15.48326587502379, 15.235827958094887], "public_verifier_s": [1.1337800420587882, 0.5772582920035347], "seed": 44, "task_id": "rpn-evaluator"}
+{"arm": "hybrid_traceback", "call_outer_s": [58.48914079100359, 16.943488082964905], "public_verifier_s": [0.604315499891527, 0.5472344999434426], "seed": 44, "task_id": "rpn-evaluator"}
+{"arm": "hybrid_traceback", "call_outer_s": [26.893137709004804], "public_verifier_s": [0.5772715000202879], "seed": 42, "task_id": "rle"}
+{"arm": "warm_raw", "call_outer_s": [18.99879483296536], "public_verifier_s": [0.5585499999579042], "seed": 42, "task_id": "rle"}
+{"arm": "direct_32b", "call_outer_s": [5.988890166976489], "public_verifier_s": [0.5453428330365568], "seed": 42, "task_id": "rle"}
+{"arm": "direct_32b_repair", "call_outer_s": [5.965411707991734], "public_verifier_s": [0.542158291907981], "seed": 42, "task_id": "rle"}
+{"arm": "warm_raw", "call_outer_s": [19.45001091598533], "public_verifier_s": [0.5978171250317246], "seed": 43, "task_id": "rle"}
+{"arm": "direct_32b", "call_outer_s": [6.035635457956232], "public_verifier_s": [0.543395375018008], "seed": 43, "task_id": "rle"}
+{"arm": "direct_32b_repair", "call_outer_s": [5.972138540935703], "public_verifier_s": [0.5606641659978777], "seed": 43, "task_id": "rle"}
+{"arm": "hybrid_traceback", "call_outer_s": [18.987152667017654], "public_verifier_s": [0.6173758750082925], "seed": 43, "task_id": "rle"}
+{"arm": "direct_32b", "call_outer_s": [6.006152792018838], "public_verifier_s": [0.5294855410465971], "seed": 44, "task_id": "rle"}
+{"arm": "direct_32b_repair", "call_outer_s": [5.985119458986446], "public_verifier_s": [0.5360179159324616], "seed": 44, "task_id": "rle"}
+{"arm": "hybrid_traceback", "call_outer_s": [19.272802000050433], "public_verifier_s": [0.6083440000656992], "seed": 44, "task_id": "rle"}
+{"arm": "warm_raw", "call_outer_s": [19.0122822499834], "public_verifier_s": [0.5690450419206172], "seed": 44, "task_id": "rle"}
+{"arm": "warm_raw", "call_outer_s": [30.640276915975846, 8.523191666929051], "public_verifier_s": [0.6075359999667853, 0.5762592919636518], "seed": 42, "task_id": "caesar"}
+{"arm": "direct_32b", "call_outer_s": [5.972677291953005], "public_verifier_s": [0.5704651250271127], "seed": 42, "task_id": "caesar"}
+{"arm": "direct_32b_repair", "call_outer_s": [5.954812125070021, 6.688608499942347], "public_verifier_s": [0.5656987499678507, 0.5958289579721168], "seed": 42, "task_id": "caesar"}
+{"arm": "hybrid_traceback", "call_outer_s": [23.230723457993008, 7.196467292029411], "public_verifier_s": [0.561589541961439, 0.5519216249231249], "seed": 42, "task_id": "caesar"}
+{"arm": "direct_32b", "call_outer_s": [5.960402957978658], "public_verifier_s": [0.543405249947682], "seed": 43, "task_id": "caesar"}
+{"arm": "direct_32b_repair", "call_outer_s": [6.0009882090380415, 7.002940875012428], "public_verifier_s": [0.5638567499117926, 0.5616175419418141], "seed": 43, "task_id": "caesar"}
+{"arm": "hybrid_traceback", "call_outer_s": [22.597889750031754, 11.466273041907698], "public_verifier_s": [0.5737432090099901, 0.5649236669996753], "seed": 43, "task_id": "caesar"}
+{"arm": "warm_raw", "call_outer_s": [22.567089417017996, 13.723000583937392], "public_verifier_s": [0.5551162920892239, 0.6412543340120465], "seed": 43, "task_id": "caesar"}
+{"arm": "direct_32b_repair", "call_outer_s": [9.848710249993019, 10.497622292023152], "public_verifier_s": [0.6461497079581022, 0.6482061670394614], "seed": 44, "task_id": "caesar"}
+{"arm": "hybrid_traceback", "call_outer_s": [26.80252695910167, 9.138652916997671], "public_verifier_s": [0.5412865839898586, 0.5530178749468178], "seed": 44, "task_id": "caesar"}
+{"arm": "warm_raw", "call_outer_s": [26.855553457979113, 9.865564750041813], "public_verifier_s": [0.6262381250271574, 0.5495535830268636], "seed": 44, "task_id": "caesar"}
+{"arm": "direct_32b", "call_outer_s": [6.033152875024825], "public_verifier_s": [0.5430855409940705], "seed": 44, "task_id": "caesar"}
+{"arm": "direct_32b", "call_outer_s": [6.6606783750467], "public_verifier_s": [0.5416608749656007], "seed": 42, "task_id": "matrix-transpose"}
+{"arm": "direct_32b_repair", "call_outer_s": [6.680584208923392], "public_verifier_s": [0.5336959999985993], "seed": 42, "task_id": "matrix-transpose"}
+{"arm": "hybrid_traceback", "call_outer_s": [23.19385375001002], "public_verifier_s": [0.5571684999158606], "seed": 42, "task_id": "matrix-transpose"}
+{"arm": "warm_raw", "call_outer_s": [22.807652165996842], "public_verifier_s": [0.5504195840330794], "seed": 42, "task_id": "matrix-transpose"}
+{"arm": "direct_32b_repair", "call_outer_s": [6.499617374967784], "public_verifier_s": [0.5594875420210883], "seed": 43, "task_id": "matrix-transpose"}
+{"arm": "hybrid_traceback", "call_outer_s": [15.738016957999207], "public_verifier_s": [0.5546826659701765], "seed": 43, "task_id": "matrix-transpose"}
+{"arm": "warm_raw", "call_outer_s": [15.746516041923314], "public_verifier_s": [0.5397165839094669], "seed": 43, "task_id": "matrix-transpose"}
+{"arm": "direct_32b", "call_outer_s": [6.475640916964039], "public_verifier_s": [0.5363002079539001], "seed": 43, "task_id": "matrix-transpose"}
+{"arm": "hybrid_traceback", "call_outer_s": [15.714653667062521], "public_verifier_s": [0.5489184159087017], "seed": 44, "task_id": "matrix-transpose"}
+{"arm": "warm_raw", "call_outer_s": [15.735978165990673], "public_verifier_s": [0.5423569170525298], "seed": 44, "task_id": "matrix-transpose"}
+{"arm": "direct_32b", "call_outer_s": [6.568579832906835], "public_verifier_s": [0.5307805000338703], "seed": 44, "task_id": "matrix-transpose"}
+{"arm": "direct_32b_repair", "call_outer_s": [6.562710625003092], "public_verifier_s": [0.5353001659968868], "seed": 44, "task_id": "matrix-transpose"}
+{"arm": "direct_32b_repair", "call_outer_s": [5.183877957984805], "public_verifier_s": [0.5363337500020862], "seed": 42, "task_id": "balanced-brackets"}
+{"arm": "hybrid_traceback", "call_outer_s": [23.36234308301937], "public_verifier_s": [0.5559195419773459], "seed": 42, "task_id": "balanced-brackets"}
+{"arm": "warm_raw", "call_outer_s": [17.360436540911905], "public_verifier_s": [0.5562175830127671], "seed": 42, "task_id": "balanced-brackets"}
+{"arm": "direct_32b", "call_outer_s": [5.209928625030443], "public_verifier_s": [0.5201459579402581], "seed": 42, "task_id": "balanced-brackets"}
+{"arm": "hybrid_traceback", "call_outer_s": [17.376047290978022], "public_verifier_s": [0.5373165829805657], "seed": 43, "task_id": "balanced-brackets"}
+{"arm": "warm_raw", "call_outer_s": [17.35881737503223], "public_verifier_s": [0.5388152920641005], "seed": 43, "task_id": "balanced-brackets"}
+{"arm": "direct_32b", "call_outer_s": [5.166596124996431], "public_verifier_s": [0.5333911670604721], "seed": 43, "task_id": "balanced-brackets"}
+{"arm": "direct_32b_repair", "call_outer_s": [5.11406520800665], "public_verifier_s": [0.5407957920106128], "seed": 43, "task_id": "balanced-brackets"}
+{"arm": "warm_raw", "call_outer_s": [17.33078137494158], "public_verifier_s": [0.5430535409832373], "seed": 44, "task_id": "balanced-brackets"}
+{"arm": "direct_32b", "call_outer_s": [5.2143332909327], "public_verifier_s": [0.54561408306472], "seed": 44, "task_id": "balanced-brackets"}
+{"arm": "direct_32b_repair", "call_outer_s": [5.18867612502072], "public_verifier_s": [0.5444997089216486], "seed": 44, "task_id": "balanced-brackets"}
+{"arm": "hybrid_traceback", "call_outer_s": [17.355836042086594], "public_verifier_s": [0.5527087909867987], "seed": 44, "task_id": "balanced-brackets"}
+{"arm": "hybrid_traceback", "call_outer_s": [18.519556917017326], "public_verifier_s": [0.5499878340633586], "seed": 42, "task_id": "flatten-list"}
+{"arm": "warm_raw", "call_outer_s": [11.315199792035855], "public_verifier_s": [0.5307000000029802], "seed": 42, "task_id": "flatten-list"}
+{"arm": "direct_32b", "call_outer_s": [4.574465041980147], "public_verifier_s": [0.5323952080216259], "seed": 42, "task_id": "flatten-list"}
+{"arm": "direct_32b_repair", "call_outer_s": [4.576351832947694], "public_verifier_s": [0.541964334086515], "seed": 42, "task_id": "flatten-list"}
+{"arm": "warm_raw", "call_outer_s": [11.294308791984804], "public_verifier_s": [0.5401453749509528], "seed": 43, "task_id": "flatten-list"}
+{"arm": "direct_32b", "call_outer_s": [4.590072707971558], "public_verifier_s": [0.52589170797728], "seed": 43, "task_id": "flatten-list"}
+{"arm": "direct_32b_repair", "call_outer_s": [4.548946790979244], "public_verifier_s": [0.5293396660126746], "seed": 43, "task_id": "flatten-list"}
+{"arm": "hybrid_traceback", "call_outer_s": [11.291212207986973], "public_verifier_s": [0.5513217499246821], "seed": 43, "task_id": "flatten-list"}
+{"arm": "direct_32b", "call_outer_s": [6.336708666058257], "public_verifier_s": [0.544888750067912], "seed": 44, "task_id": "flatten-list"}
+{"arm": "direct_32b_repair", "call_outer_s": [6.331373292021453, 3.7250270830700174], "public_verifier_s": [0.5455939169041812, 0.5933680409798399], "seed": 44, "task_id": "flatten-list"}
+{"arm": "hybrid_traceback", "call_outer_s": [11.289722374989651], "public_verifier_s": [0.536498749977909], "seed": 44, "task_id": "flatten-list"}
+{"arm": "warm_raw", "call_outer_s": [11.300950833014213], "public_verifier_s": [0.5647409160155803], "seed": 44, "task_id": "flatten-list"}
+{"arm": "warm_raw", "call_outer_s": [38.12754704197869], "public_verifier_s": [0.5524250840535387], "seed": 42, "task_id": "roman-value"}
+{"arm": "direct_32b", "call_outer_s": [7.342150042066351], "public_verifier_s": [0.5293476670049131], "seed": 42, "task_id": "roman-value"}
+{"arm": "direct_32b_repair", "call_outer_s": [7.320346166961826], "public_verifier_s": [0.5432280829409137], "seed": 42, "task_id": "roman-value"}
+{"arm": "hybrid_traceback", "call_outer_s": [30.11799954099115], "public_verifier_s": [0.5397850830340758], "seed": 42, "task_id": "roman-value"}
+{"arm": "direct_32b", "call_outer_s": [7.333836916950531], "public_verifier_s": [0.5316358329728246], "seed": 43, "task_id": "roman-value"}
+{"arm": "direct_32b_repair", "call_outer_s": [7.324005957925692], "public_verifier_s": [0.5244127500336617], "seed": 43, "task_id": "roman-value"}
+{"arm": "hybrid_traceback", "call_outer_s": [30.131142082973383], "public_verifier_s": [0.5532902090344578], "seed": 43, "task_id": "roman-value"}
+{"arm": "warm_raw", "call_outer_s": [30.427309292019345], "public_verifier_s": [0.524102249997668], "seed": 43, "task_id": "roman-value"}
+{"arm": "direct_32b_repair", "call_outer_s": [7.345259541994892], "public_verifier_s": [0.523964749998413], "seed": 44, "task_id": "roman-value"}
+{"arm": "hybrid_traceback", "call_outer_s": [30.084301082999445], "public_verifier_s": [0.5350245001027361], "seed": 44, "task_id": "roman-value"}
+{"arm": "warm_raw", "call_outer_s": [30.086495874915272], "public_verifier_s": [0.5376137079438195], "seed": 44, "task_id": "roman-value"}
+{"arm": "direct_32b", "call_outer_s": [7.3159091249108315], "public_verifier_s": [0.5464481669478118], "seed": 44, "task_id": "roman-value"}
+{"arm": "direct_32b", "call_outer_s": [10.467669915989973], "public_verifier_s": [0.5453960829181597], "seed": 42, "task_id": "ascii-slug"}
+{"arm": "direct_32b_repair", "call_outer_s": [10.492256000055932, 10.050175792071968], "public_verifier_s": [0.5560403750278056, 0.5788446660153568], "seed": 42, "task_id": "ascii-slug"}
+{"arm": "hybrid_traceback", "call_outer_s": [25.9832782499725], "public_verifier_s": [0.5996680411044508], "seed": 42, "task_id": "ascii-slug"}
+{"arm": "warm_raw", "call_outer_s": [17.330112290917896], "public_verifier_s": [0.60919162502978], "seed": 42, "task_id": "ascii-slug"}
+{"arm": "direct_32b_repair", "call_outer_s": [7.720432874979451, 9.721469292067923], "public_verifier_s": [0.5463344160234556, 0.5814824160188437], "seed": 43, "task_id": "ascii-slug"}
+{"arm": "hybrid_traceback", "call_outer_s": [17.33573387505021], "public_verifier_s": [0.5557839169632643], "seed": 43, "task_id": "ascii-slug"}
+{"arm": "warm_raw", "call_outer_s": [17.329669875092804], "public_verifier_s": [0.5467243749881163], "seed": 43, "task_id": "ascii-slug"}
+{"arm": "direct_32b", "call_outer_s": [7.694731499999762], "public_verifier_s": [0.554041541996412], "seed": 43, "task_id": "ascii-slug"}
+{"arm": "hybrid_traceback", "call_outer_s": [17.335332125076093], "public_verifier_s": [0.543614250025712], "seed": 44, "task_id": "ascii-slug"}
+{"arm": "warm_raw", "call_outer_s": [17.354734917054884], "public_verifier_s": [0.5557011659257114], "seed": 44, "task_id": "ascii-slug"}
+{"arm": "direct_32b", "call_outer_s": [8.529973207972944], "public_verifier_s": [0.5591181250056252], "seed": 44, "task_id": "ascii-slug"}
+{"arm": "direct_32b_repair", "call_outer_s": [8.531531707965769, 8.880015249946155], "public_verifier_s": [0.5629276250256225, 0.5587648330256343], "seed": 44, "task_id": "ascii-slug"}
+{"arm": "direct_32b_repair", "call_outer_s": [4.937290166970342], "public_verifier_s": [0.5402392499381676], "seed": 42, "task_id": "moving-mean"}
+{"arm": "hybrid_traceback", "call_outer_s": [25.155167457996868], "public_verifier_s": [0.5495943339774385], "seed": 42, "task_id": "moving-mean"}
+{"arm": "warm_raw", "call_outer_s": [17.34787012496963], "public_verifier_s": [0.599463416961953], "seed": 42, "task_id": "moving-mean"}
+{"arm": "direct_32b", "call_outer_s": [4.950678208027966], "public_verifier_s": [0.5347967909183353], "seed": 42, "task_id": "moving-mean"}
+{"arm": "hybrid_traceback", "call_outer_s": [17.401865250081755], "public_verifier_s": [0.5822410829132423], "seed": 43, "task_id": "moving-mean"}
+{"arm": "warm_raw", "call_outer_s": [17.354112708941102], "public_verifier_s": [0.534828833071515], "seed": 43, "task_id": "moving-mean"}
+{"arm": "direct_32b", "call_outer_s": [4.945956583018415], "public_verifier_s": [0.5278150408994406], "seed": 43, "task_id": "moving-mean"}
+{"arm": "direct_32b_repair", "call_outer_s": [4.917277792003006], "public_verifier_s": [0.539804624975659], "seed": 43, "task_id": "moving-mean"}
+{"arm": "warm_raw", "call_outer_s": [17.3380959170172], "public_verifier_s": [0.5453321250388399], "seed": 44, "task_id": "moving-mean"}
+{"arm": "direct_32b", "call_outer_s": [4.955013207974844], "public_verifier_s": [0.5451184590347111], "seed": 44, "task_id": "moving-mean"}
+{"arm": "direct_32b_repair", "call_outer_s": [4.919825125019997], "public_verifier_s": [0.5451115840114653], "seed": 44, "task_id": "moving-mean"}
+{"arm": "hybrid_traceback", "call_outer_s": [17.351699791965075], "public_verifier_s": [0.5476093750912696], "seed": 44, "task_id": "moving-mean"}
+{"arm": "hybrid_traceback", "call_outer_s": [16.7393317919923], "public_verifier_s": [0.6531287089455873], "seed": 42, "task_id": "dedup-first"}
+{"arm": "warm_raw", "call_outer_s": [9.161067874985747], "public_verifier_s": [0.5648738750023767], "seed": 42, "task_id": "dedup-first"}
+{"arm": "direct_32b", "call_outer_s": [3.0630414580227807], "public_verifier_s": [0.5498317499877885], "seed": 42, "task_id": "dedup-first"}
+{"arm": "direct_32b_repair", "call_outer_s": [3.0475283750565723], "public_verifier_s": [0.5466093749273568], "seed": 42, "task_id": "dedup-first"}
+{"arm": "warm_raw", "call_outer_s": [9.135327041964047], "public_verifier_s": [0.5652371250325814], "seed": 43, "task_id": "dedup-first"}
+{"arm": "direct_32b", "call_outer_s": [3.0724501670338213], "public_verifier_s": [0.543422874994576], "seed": 43, "task_id": "dedup-first"}
+{"arm": "direct_32b_repair", "call_outer_s": [3.0726809159386903], "public_verifier_s": [0.5763292909832671], "seed": 43, "task_id": "dedup-first"}
+{"arm": "hybrid_traceback", "call_outer_s": [9.084218874922954], "public_verifier_s": [0.5561022500041872], "seed": 43, "task_id": "dedup-first"}
+{"arm": "direct_32b", "call_outer_s": [3.0322372500086203], "public_verifier_s": [0.5336511250352487], "seed": 44, "task_id": "dedup-first"}
+{"arm": "direct_32b_repair", "call_outer_s": [3.006298082997091], "public_verifier_s": [0.5356373749673367], "seed": 44, "task_id": "dedup-first"}
+{"arm": "hybrid_traceback", "call_outer_s": [9.093805250013247], "public_verifier_s": [0.5615753330057487], "seed": 44, "task_id": "dedup-first"}
+{"arm": "warm_raw", "call_outer_s": [9.088795542018488], "public_verifier_s": [0.5435973749263212], "seed": 44, "task_id": "dedup-first"}
+{"arm": "warm_raw", "call_outer_s": [19.44765104202088], "public_verifier_s": [0.5928102909820154], "seed": 42, "task_id": "chunk-list"}
+{"arm": "direct_32b", "call_outer_s": [3.9198413339909166], "public_verifier_s": [0.5358479160349816], "seed": 42, "task_id": "chunk-list"}
+{"arm": "direct_32b_repair", "call_outer_s": [3.854285917012021], "public_verifier_s": [0.5411497500026599], "seed": 42, "task_id": "chunk-list"}
+{"arm": "hybrid_traceback", "call_outer_s": [11.502985583036207], "public_verifier_s": [0.5570578330662102], "seed": 42, "task_id": "chunk-list"}
+{"arm": "direct_32b", "call_outer_s": [4.148720209021121], "public_verifier_s": [0.5373505830066279], "seed": 43, "task_id": "chunk-list"}
+{"arm": "direct_32b_repair", "call_outer_s": [4.120508042047732], "public_verifier_s": [0.5498420830117539], "seed": 43, "task_id": "chunk-list"}
+{"arm": "hybrid_traceback", "call_outer_s": [11.485014040954411], "public_verifier_s": [0.5601799159776419], "seed": 43, "task_id": "chunk-list"}
+{"arm": "warm_raw", "call_outer_s": [11.506999250035733], "public_verifier_s": [0.5529759579803795], "seed": 43, "task_id": "chunk-list"}
+{"arm": "direct_32b_repair", "call_outer_s": [3.897815833101049], "public_verifier_s": [0.5401345000136644], "seed": 44, "task_id": "chunk-list"}
+{"arm": "hybrid_traceback", "call_outer_s": [11.534732709056698], "public_verifier_s": [0.5658620420144871], "seed": 44, "task_id": "chunk-list"}
+{"arm": "warm_raw", "call_outer_s": [11.520772707997821], "public_verifier_s": [0.5496647499967366], "seed": 44, "task_id": "chunk-list"}
+{"arm": "direct_32b", "call_outer_s": [3.894492334104143], "public_verifier_s": [0.5781054999679327], "seed": 44, "task_id": "chunk-list"}
+{"arm": "direct_32b", "call_outer_s": [4.156585999997333], "public_verifier_s": [0.5334396249381825], "seed": 42, "task_id": "count-vowels"}
+{"arm": "direct_32b_repair", "call_outer_s": [4.184762750053778], "public_verifier_s": [0.5527464170008898], "seed": 42, "task_id": "count-vowels"}
+{"arm": "hybrid_traceback", "call_outer_s": [16.82603870902676], "public_verifier_s": [0.557439916068688], "seed": 42, "task_id": "count-vowels"}
+{"arm": "warm_raw", "call_outer_s": [9.70351895794738], "public_verifier_s": [0.5373407079605386], "seed": 42, "task_id": "count-vowels"}
+{"arm": "direct_32b_repair", "call_outer_s": [4.191995875095017], "public_verifier_s": [0.5334140829509124], "seed": 43, "task_id": "count-vowels"}
+{"arm": "hybrid_traceback", "call_outer_s": [9.681256666895933], "public_verifier_s": [0.5425744159147143], "seed": 43, "task_id": "count-vowels"}
+{"arm": "warm_raw", "call_outer_s": [9.692666958086193], "public_verifier_s": [0.5398233749438077], "seed": 43, "task_id": "count-vowels"}
+{"arm": "direct_32b", "call_outer_s": [4.203893666970544], "public_verifier_s": [0.5515497089363635], "seed": 43, "task_id": "count-vowels"}
+{"arm": "hybrid_traceback", "call_outer_s": [9.694253084016964], "public_verifier_s": [0.5375456250039861], "seed": 44, "task_id": "count-vowels"}
+{"arm": "warm_raw", "call_outer_s": [9.686386457993649], "public_verifier_s": [0.5473029999993742], "seed": 44, "task_id": "count-vowels"}
+{"arm": "direct_32b", "call_outer_s": [4.171361624961719], "public_verifier_s": [0.5384483750676736], "seed": 44, "task_id": "count-vowels"}
+{"arm": "direct_32b_repair", "call_outer_s": [4.15091508300975], "public_verifier_s": [0.5306743750115857], "seed": 44, "task_id": "count-vowels"}
+{"arm": "direct_32b_repair", "call_outer_s": [12.358806082978845], "public_verifier_s": [0.5365673750638962], "seed": 42, "task_id": "sum-diagonals"}
+{"arm": "hybrid_traceback", "call_outer_s": [46.30522687500343], "public_verifier_s": [0.5978860419709235], "seed": 42, "task_id": "sum-diagonals"}
+{"arm": "warm_raw", "call_outer_s": [34.12637475004885], "public_verifier_s": [0.5442393750417978], "seed": 42, "task_id": "sum-diagonals"}
+{"arm": "direct_32b", "call_outer_s": [12.37109612498898], "public_verifier_s": [0.5299700410105288], "seed": 42, "task_id": "sum-diagonals"}
+{"arm": "hybrid_traceback", "call_outer_s": [34.10365737497341], "public_verifier_s": [0.5451852499973029], "seed": 43, "task_id": "sum-diagonals"}
+{"arm": "warm_raw", "call_outer_s": [34.313297290937044], "public_verifier_s": [0.6013101669959724], "seed": 43, "task_id": "sum-diagonals"}
+{"arm": "direct_32b", "call_outer_s": [11.1675182080362], "public_verifier_s": [0.5496439159614965], "seed": 43, "task_id": "sum-diagonals"}
+{"arm": "direct_32b_repair", "call_outer_s": [11.168354084016755], "public_verifier_s": [0.542469208012335], "seed": 43, "task_id": "sum-diagonals"}
+{"arm": "warm_raw", "call_outer_s": [34.005489332950674], "public_verifier_s": [0.5519700420554727], "seed": 44, "task_id": "sum-diagonals"}
+{"arm": "direct_32b", "call_outer_s": [8.909782417002134], "public_verifier_s": [0.5416794589255005], "seed": 44, "task_id": "sum-diagonals"}
+{"arm": "direct_32b_repair", "call_outer_s": [8.902882374939509, 7.38067487499211], "public_verifier_s": [0.551371542038396, 0.5772072089603171], "seed": 44, "task_id": "sum-diagonals"}
+{"arm": "hybrid_traceback", "call_outer_s": [33.91562787501607], "public_verifier_s": [0.5519205420278013], "seed": 44, "task_id": "sum-diagonals"}
+{"arm": "hybrid_traceback", "call_outer_s": [55.142764832940884, 14.782879417063668], "public_verifier_s": [0.5987520830240101, 0.5988862920785323], "seed": 42, "task_id": "mini-ini"}
+{"arm": "warm_raw", "call_outer_s": [43.046156083932146], "public_verifier_s": [0.5516735409619287], "seed": 42, "task_id": "mini-ini"}
+{"arm": "direct_32b", "call_outer_s": [17.148245875025168], "public_verifier_s": [0.5581998750567436], "seed": 42, "task_id": "mini-ini"}
+{"arm": "direct_32b_repair", "call_outer_s": [17.39610645803623, 16.053564166999422], "public_verifier_s": [0.6386512080207467, 0.6763554159551859], "seed": 42, "task_id": "mini-ini"}
+{"arm": "warm_raw", "call_outer_s": [43.04439441696741], "public_verifier_s": [0.5850163330323994], "seed": 43, "task_id": "mini-ini"}
+{"arm": "direct_32b", "call_outer_s": [33.722538458998315], "public_verifier_s": [0.619974791072309], "seed": 43, "task_id": "mini-ini"}
+{"arm": "direct_32b_repair", "call_outer_s": [27.059239375055768], "public_verifier_s": [0.5251861249562353], "seed": 43, "task_id": "mini-ini"}
+{"arm": "hybrid_traceback", "call_outer_s": [43.02676220797002], "public_verifier_s": [0.5463928750250489], "seed": 43, "task_id": "mini-ini"}
+{"arm": "direct_32b", "call_outer_s": [16.798674916964956], "public_verifier_s": [0.541486292029731], "seed": 44, "task_id": "mini-ini"}
+{"arm": "direct_32b_repair", "call_outer_s": [16.921022915979847], "public_verifier_s": [0.6718321670778096], "seed": 44, "task_id": "mini-ini"}
+{"arm": "hybrid_traceback", "call_outer_s": [43.08195841696579], "public_verifier_s": [0.5452730410033837], "seed": 44, "task_id": "mini-ini"}
+{"arm": "warm_raw", "call_outer_s": [43.11378316709306], "public_verifier_s": [0.565877459011972], "seed": 44, "task_id": "mini-ini"}
+{"arm": "warm_raw", "call_outer_s": [44.287097958964296, 26.89834025001619], "public_verifier_s": [0.5889920829795301, 0.5454763330053538], "seed": 42, "task_id": "star-glob"}
+{"arm": "direct_32b", "call_outer_s": [15.976545208017342], "public_verifier_s": [0.5969037909526378], "seed": 42, "task_id": "star-glob"}
+{"arm": "direct_32b_repair", "call_outer_s": [16.206847417051904, 12.126024250057526], "public_verifier_s": [0.5789866250706837, 0.5572585419286042], "seed": 42, "task_id": "star-glob"}
+{"arm": "hybrid_traceback", "call_outer_s": [53.767929124995135, 22.42362899996806], "public_verifier_s": [0.5575835410272703, 0.5901982079958543], "seed": 42, "task_id": "star-glob"}
+{"arm": "direct_32b", "call_outer_s": [12.740861500031315], "public_verifier_s": [0.5389587499666959], "seed": 43, "task_id": "star-glob"}
+{"arm": "direct_32b_repair", "call_outer_s": [11.61250683304388, 12.319693625089712], "public_verifier_s": [0.5553859999636188, 0.5730216249357909], "seed": 43, "task_id": "star-glob"}
+{"arm": "hybrid_traceback", "call_outer_s": [53.61213087500073, 10.382315709022805], "public_verifier_s": [0.5331496659200639, 0.5349430000642315], "seed": 43, "task_id": "star-glob"}
+{"arm": "warm_raw", "call_outer_s": [53.856209540972486, 16.95785979204811], "public_verifier_s": [0.5346754170022905, 0.5371352919610217], "seed": 43, "task_id": "star-glob"}
+{"arm": "direct_32b_repair", "call_outer_s": [12.580701541970484, 12.394538457971066], "public_verifier_s": [0.5414760420098901, 0.5589164169505239], "seed": 44, "task_id": "star-glob"}
+{"arm": "hybrid_traceback", "call_outer_s": [45.85160779196303, 13.816362207988277], "public_verifier_s": [0.5515443329932168, 0.5414215000346303], "seed": 44, "task_id": "star-glob"}
+{"arm": "warm_raw", "call_outer_s": [45.99581687501632, 17.7848309999099], "public_verifier_s": [0.5365558749763295, 0.5577265419997275], "seed": 44, "task_id": "star-glob"}
+{"arm": "direct_32b", "call_outer_s": [12.6320415410446], "public_verifier_s": [0.543490624986589], "seed": 44, "task_id": "star-glob"}
+{"arm": "direct_32b", "call_outer_s": [11.903286000015214], "public_verifier_s": [0.5596187500050291], "seed": 42, "task_id": "expression-lex"}
+{"arm": "direct_32b_repair", "call_outer_s": [12.109582458972, 12.643878791946918], "public_verifier_s": [0.5833714579930529, 0.5571074170293286], "seed": 42, "task_id": "expression-lex"}
+{"arm": "hybrid_traceback", "call_outer_s": [46.80680429202039, 15.495231417007744], "public_verifier_s": [0.5398425830062479, 0.5448290000203997], "seed": 42, "task_id": "expression-lex"}
+{"arm": "warm_raw", "call_outer_s": [38.33665429102257, 12.429269750020467], "public_verifier_s": [0.5352544999914244, 0.5686176670715213], "seed": 42, "task_id": "expression-lex"}
+{"arm": "direct_32b_repair", "call_outer_s": [11.694529542000964, 12.06715004099533], "public_verifier_s": [0.5396807920187712, 0.5229774171020836], "seed": 43, "task_id": "expression-lex"}
+{"arm": "hybrid_traceback", "call_outer_s": [37.30969741696026, 12.165801583905704], "public_verifier_s": [0.5283648339100182, 0.5304912920109928], "seed": 43, "task_id": "expression-lex"}
+{"arm": "warm_raw", "call_outer_s": [37.320435292087495, 12.043796250014566], "public_verifier_s": [0.5364109160145745, 0.6097519589820877], "seed": 43, "task_id": "expression-lex"}
+{"arm": "direct_32b", "call_outer_s": [11.701841124915518], "public_verifier_s": [0.5313767499756068], "seed": 43, "task_id": "expression-lex"}
+{"arm": "hybrid_traceback", "call_outer_s": [37.25502325000707, 12.028491500066593], "public_verifier_s": [0.5784339170204476, 0.5171130000380799], "seed": 44, "task_id": "expression-lex"}
+{"arm": "warm_raw", "call_outer_s": [37.274147041956894, 12.173705333960243], "public_verifier_s": [0.5495577080873773, 0.5361486249603331], "seed": 44, "task_id": "expression-lex"}
+{"arm": "direct_32b", "call_outer_s": [11.559023374924436], "public_verifier_s": [0.5378395420266315], "seed": 44, "task_id": "expression-lex"}
+{"arm": "direct_32b_repair", "call_outer_s": [11.58780020789709, 12.123907999950461], "public_verifier_s": [0.5259984580334276, 0.5330634170677513], "seed": 44, "task_id": "expression-lex"}
+{"arm": "direct_32b_repair", "call_outer_s": [15.165307875024155, 17.26217258302495], "public_verifier_s": [0.5551555410493165, 0.5233258339576423], "seed": 42, "task_id": "sliding-limit"}
+{"arm": "hybrid_traceback", "call_outer_s": [49.26530950004235, 15.294897208106704], "public_verifier_s": [0.5464166669407859, 0.528926125029102], "seed": 42, "task_id": "sliding-limit"}
+{"arm": "warm_raw", "call_outer_s": [39.70663633395452, 18.003805042011663], "public_verifier_s": [0.5386669170111418, 0.520257042022422], "seed": 42, "task_id": "sliding-limit"}
+{"arm": "direct_32b", "call_outer_s": [14.836558833019808], "public_verifier_s": [0.5362438339507207], "seed": 42, "task_id": "sliding-limit"}
+{"arm": "hybrid_traceback", "call_outer_s": [213.1401169579476, 14.928822707966901], "public_verifier_s": [0.0005301249912008643, 0.5755574590293691], "seed": 43, "task_id": "sliding-limit"}
+{"arm": "warm_raw", "call_outer_s": [213.20056883408688, 15.79036020906642], "public_verifier_s": [0.000563165987841785, 0.5878192499512807], "seed": 43, "task_id": "sliding-limit"}
+{"arm": "direct_32b", "call_outer_s": [15.031421291991137], "public_verifier_s": [0.5258121249498799], "seed": 43, "task_id": "sliding-limit"}
+{"arm": "direct_32b_repair", "call_outer_s": [15.113184832967818], "public_verifier_s": [0.5310522079234943], "seed": 43, "task_id": "sliding-limit"}
+{"arm": "warm_raw", "call_outer_s": [39.37679745792411, 13.99605912505649], "public_verifier_s": [0.5459234580630437, 0.549031125032343], "seed": 44, "task_id": "sliding-limit"}
+{"arm": "direct_32b", "call_outer_s": [9.495090749929659], "public_verifier_s": [0.5469665830023587], "seed": 44, "task_id": "sliding-limit"}
+{"arm": "direct_32b_repair", "call_outer_s": [9.745707374997437, 16.61164620902855], "public_verifier_s": [0.5882292079040781, 0.5447525839554146], "seed": 44, "task_id": "sliding-limit"}
+{"arm": "hybrid_traceback", "call_outer_s": [39.37379762495402, 9.469918375019915], "public_verifier_s": [0.5438865410396829, 0.5477227079682052], "seed": 44, "task_id": "sliding-limit"}
+{"arm": "hybrid_traceback", "call_outer_s": [26.759193749981932], "public_verifier_s": [0.5345293339341879], "seed": 42, "task_id": "prefix-index"}
+{"arm": "warm_raw", "call_outer_s": [17.39369545795489], "public_verifier_s": [0.5568141249241307], "seed": 42, "task_id": "prefix-index"}
+{"arm": "direct_32b", "call_outer_s": [5.170284291962162], "public_verifier_s": [0.5199512499384582], "seed": 42, "task_id": "prefix-index"}
+{"arm": "direct_32b_repair", "call_outer_s": [5.180534625076689], "public_verifier_s": [0.5329059580108151], "seed": 42, "task_id": "prefix-index"}
+{"arm": "warm_raw", "call_outer_s": [17.36560812499374], "public_verifier_s": [0.5328125000232831], "seed": 43, "task_id": "prefix-index"}
+{"arm": "direct_32b", "call_outer_s": [5.175912083010189], "public_verifier_s": [0.5322972920257598], "seed": 43, "task_id": "prefix-index"}
+{"arm": "direct_32b_repair", "call_outer_s": [5.1649744170717895], "public_verifier_s": [0.5201324999798089], "seed": 43, "task_id": "prefix-index"}
+{"arm": "hybrid_traceback", "call_outer_s": [17.404426000081003], "public_verifier_s": [0.5586313749663532], "seed": 43, "task_id": "prefix-index"}
+{"arm": "direct_32b", "call_outer_s": [5.1825534999370575], "public_verifier_s": [0.5378842910286039], "seed": 44, "task_id": "prefix-index"}
+{"arm": "direct_32b_repair", "call_outer_s": [5.182044915971346], "public_verifier_s": [0.5294003749731928], "seed": 44, "task_id": "prefix-index"}
+{"arm": "hybrid_traceback", "call_outer_s": [17.353162582963705], "public_verifier_s": [0.524080540984869], "seed": 44, "task_id": "prefix-index"}
+{"arm": "warm_raw", "call_outer_s": [17.349259249982424], "public_verifier_s": [0.5191859579645097], "seed": 44, "task_id": "prefix-index"}
+{"arm": "warm_raw", "call_outer_s": [48.06763179204427, 14.019454582943581], "public_verifier_s": [0.5150879160501063, 0.5556536660296842], "seed": 42, "task_id": "query-pairs"}
+{"arm": "direct_32b", "call_outer_s": [10.644216874963604], "public_verifier_s": [0.5271761249750853], "seed": 42, "task_id": "query-pairs"}
+{"arm": "direct_32b_repair", "call_outer_s": [10.7094034999609, 11.559940957929939], "public_verifier_s": [0.5515137079637498, 0.5746779999462888], "seed": 42, "task_id": "query-pairs"}
+{"arm": "hybrid_traceback", "call_outer_s": [35.804266249993816, 11.923397958977148], "public_verifier_s": [0.5391871249303222, 0.5918962920550257], "seed": 42, "task_id": "query-pairs"}
+{"arm": "direct_32b", "call_outer_s": [9.652602042071521], "public_verifier_s": [0.5431871250038967], "seed": 43, "task_id": "query-pairs"}
+{"arm": "direct_32b_repair", "call_outer_s": [9.678258665953763, 11.094262833008543], "public_verifier_s": [0.5350924170343205, 0.5934037079568952], "seed": 43, "task_id": "query-pairs"}
+{"arm": "hybrid_traceback", "call_outer_s": [36.82363758306019, 15.235488999984227], "public_verifier_s": [0.528988458099775, 0.5333956250688061], "seed": 43, "task_id": "query-pairs"}
+{"arm": "warm_raw", "call_outer_s": [36.83531083306298, 14.855963083100505], "public_verifier_s": [0.5752602919237688, 0.5340453330427408], "seed": 43, "task_id": "query-pairs"}
+{"arm": "direct_32b_repair", "call_outer_s": [9.56389470899012, 11.236286333063617], "public_verifier_s": [0.5379071249626577, 0.5305856659542769], "seed": 44, "task_id": "query-pairs"}
+{"arm": "hybrid_traceback", "call_outer_s": [36.79365066695027, 11.80680683394894], "public_verifier_s": [0.5377156659960747, 0.5374974170699716], "seed": 44, "task_id": "query-pairs"}
+{"arm": "warm_raw", "call_outer_s": [36.890031333081424, 14.817486417014152], "public_verifier_s": [0.5299861669773236, 0.5405361669836566], "seed": 44, "task_id": "query-pairs"}
+{"arm": "direct_32b", "call_outer_s": [9.52461574994959], "public_verifier_s": [0.5674841250292957], "seed": 44, "task_id": "query-pairs"}
+{"arm": "direct_32b", "call_outer_s": [10.36923145793844], "public_verifier_s": [0.5339499580441043], "seed": 42, "task_id": "version-increment"}
+{"arm": "direct_32b_repair", "call_outer_s": [10.462022542022169, 9.96051612496376], "public_verifier_s": [0.5647590419976041, 0.5583201670087874], "seed": 42, "task_id": "version-increment"}
+{"arm": "hybrid_traceback", "call_outer_s": [64.85458024998661, 10.419669625000097], "public_verifier_s": [0.5261973750311881, 0.5496785829309374], "seed": 42, "task_id": "version-increment"}
+{"arm": "warm_raw", "call_outer_s": [55.73816375003662, 19.523304792004637], "public_verifier_s": [0.5619432920357212, 0.5494022089987993], "seed": 42, "task_id": "version-increment"}
+{"arm": "direct_32b_repair", "call_outer_s": [10.318783708964474, 8.014600624912418], "public_verifier_s": [0.6081138750305399, 0.5789629589999095], "seed": 43, "task_id": "version-increment"}
+{"arm": "hybrid_traceback", "call_outer_s": [55.602305458975025, 10.854828667012043], "public_verifier_s": [0.5963589169550687, 0.5527427500346676], "seed": 43, "task_id": "version-increment"}
+{"arm": "warm_raw", "call_outer_s": [55.628407583921216, 18.618731042020954], "public_verifier_s": [0.5276620420627296, 0.6302095839055255], "seed": 43, "task_id": "version-increment"}
+{"arm": "direct_32b", "call_outer_s": [10.32433558406774], "public_verifier_s": [0.550816041068174], "seed": 43, "task_id": "version-increment"}
+{"arm": "hybrid_traceback", "call_outer_s": [55.79817912494764, 10.817297959001735], "public_verifier_s": [0.6100437080021948, 0.53699291695375], "seed": 44, "task_id": "version-increment"}
+{"arm": "warm_raw", "call_outer_s": [55.76202437502798, 17.974343582987785], "public_verifier_s": [0.5732683750102296, 0.6202476670732722], "seed": 44, "task_id": "version-increment"}
+{"arm": "direct_32b", "call_outer_s": [10.781356999999844], "public_verifier_s": [0.5399638749659061], "seed": 44, "task_id": "version-increment"}
+{"arm": "direct_32b_repair", "call_outer_s": [11.020050416933373, 10.599158625002019], "public_verifier_s": [0.5692320420639589, 0.5582081250613555], "seed": 44, "task_id": "version-increment"}
+{"arm": "direct_32b_repair", "call_outer_s": [17.689459791989066, 15.098303999984637], "public_verifier_s": [0.551892708055675, 0.5794033330166712], "seed": 42, "task_id": "inclusive-coverage"}
+{"arm": "hybrid_traceback", "call_outer_s": [63.89255037496332, 17.089811792000546], "public_verifier_s": [1.5589706669998122, 0.5846009170054458], "seed": 42, "task_id": "inclusive-coverage"}
+{"arm": "warm_raw", "call_outer_s": [63.93331333299284, 14.841634083000827], "public_verifier_s": [1.50667324999813, 0.5765253749996191], "seed": 42, "task_id": "inclusive-coverage"}
+{"arm": "direct_32b", "call_outer_s": [17.148360749997664], "public_verifier_s": [0.5620942499954253], "seed": 42, "task_id": "inclusive-coverage"}
+{"arm": "hybrid_traceback", "call_outer_s": [61.67284437500348, 14.836316834000172], "public_verifier_s": [0.5834529159910744, 0.5587640830053715], "seed": 43, "task_id": "inclusive-coverage"}
+{"arm": "warm_raw", "call_outer_s": [61.64077187499788, 18.60555100000056], "public_verifier_s": [0.5790342919935938, 0.6790402500046184], "seed": 43, "task_id": "inclusive-coverage"}
+{"arm": "direct_32b", "call_outer_s": [16.948910582999815], "public_verifier_s": [0.5710257920000004], "seed": 43, "task_id": "inclusive-coverage"}
+{"arm": "direct_32b_repair", "call_outer_s": [17.37843533299747, 12.768203958010417], "public_verifier_s": [0.573117749998346, 0.5616762499994365], "seed": 43, "task_id": "inclusive-coverage"}
+{"arm": "warm_raw", "call_outer_s": [58.439653333000024, 14.56650037500367], "public_verifier_s": [1.5819362920010462, 0.6353715420118533], "seed": 44, "task_id": "inclusive-coverage"}
+{"arm": "direct_32b", "call_outer_s": [15.881610666998313], "public_verifier_s": [0.562506709000445], "seed": 44, "task_id": "inclusive-coverage"}
+{"arm": "direct_32b_repair", "call_outer_s": [15.871287457994185, 12.393202582999947], "public_verifier_s": [0.5596544579893816, 0.5562205000023823], "seed": 44, "task_id": "inclusive-coverage"}
+{"arm": "hybrid_traceback", "call_outer_s": [57.781719834005344, 15.866000292007811], "public_verifier_s": [1.4840518749988405, 0.6318227919982746], "seed": 44, "task_id": "inclusive-coverage"}
+{"arm": "hybrid_traceback", "call_outer_s": [82.49979775000247, 11.53628362499876], "public_verifier_s": [0.5491362079919782, 0.5617443329974776], "seed": 42, "task_id": "literal-interpolation"}
+{"arm": "warm_raw", "call_outer_s": [71.95455920899985, 19.54948845799663], "public_verifier_s": [0.5789265830098884, 0.5712441250070697], "seed": 42, "task_id": "literal-interpolation"}
+{"arm": "direct_32b", "call_outer_s": [10.81192474999989], "public_verifier_s": [0.551959040996735], "seed": 42, "task_id": "literal-interpolation"}
+{"arm": "direct_32b_repair", "call_outer_s": [11.030395667010453, 13.229134082997916], "public_verifier_s": [0.593310833995929, 0.6778725829935865], "seed": 42, "task_id": "literal-interpolation"}
+{"arm": "warm_raw", "call_outer_s": [71.62704329199914, 20.00907337499666], "public_verifier_s": [0.5438443330058362, 0.5618082500004675], "seed": 43, "task_id": "literal-interpolation"}
+{"arm": "direct_32b", "call_outer_s": [15.870713625001372], "public_verifier_s": [0.5659035410062643], "seed": 43, "task_id": "literal-interpolation"}
+{"arm": "direct_32b_repair", "call_outer_s": [16.163102833001176, 17.36024466699746], "public_verifier_s": [0.5786956250085495, 0.5504220419970807], "seed": 43, "task_id": "literal-interpolation"}
+{"arm": "hybrid_traceback", "call_outer_s": [71.67410145800386, 10.265426124999067], "public_verifier_s": [0.5595674579963088, 0.5493947500071954], "seed": 43, "task_id": "literal-interpolation"}
+{"arm": "direct_32b", "call_outer_s": [17.101173167000525], "public_verifier_s": [0.5616619999927934], "seed": 44, "task_id": "literal-interpolation"}
+{"arm": "direct_32b_repair", "call_outer_s": [17.171691750001628], "public_verifier_s": [0.5741381670086412], "seed": 44, "task_id": "literal-interpolation"}
+{"arm": "hybrid_traceback", "call_outer_s": [71.97376599999552, 21.10076304100221], "public_verifier_s": [0.5666340829920955, 0.5626346250064671], "seed": 44, "task_id": "literal-interpolation"}
+{"arm": "warm_raw", "call_outer_s": [71.93095599999651, 18.47349674999714], "public_verifier_s": [0.5690043340000557, 0.6411211670056218], "seed": 44, "task_id": "literal-interpolation"}
+{"arm": "warm_raw", "call_outer_s": [24.704373166998266, 10.029105541994795], "public_verifier_s": [0.5917918330087559, 0.5530857499979902], "seed": 42, "task_id": "stable-priority"}
+{"arm": "direct_32b", "call_outer_s": [9.362622500004363], "public_verifier_s": [0.5544165419996716], "seed": 42, "task_id": "stable-priority"}
+{"arm": "direct_32b_repair", "call_outer_s": [9.473727165997843], "public_verifier_s": [0.5745632920006756], "seed": 42, "task_id": "stable-priority"}
+{"arm": "hybrid_traceback", "call_outer_s": [17.17942516700714, 9.413009374999092], "public_verifier_s": [0.596151292003924, 0.5460777910047909], "seed": 42, "task_id": "stable-priority"}
+{"arm": "direct_32b", "call_outer_s": [7.5343130830005975], "public_verifier_s": [0.5466355410026154], "seed": 43, "task_id": "stable-priority"}
+{"arm": "direct_32b_repair", "call_outer_s": [7.592440833002911], "public_verifier_s": [0.55369862500811], "seed": 43, "task_id": "stable-priority"}
+{"arm": "hybrid_traceback", "call_outer_s": [16.556476166006178, 7.576758625000366], "public_verifier_s": [0.5956552919960814, 0.5583602080005221], "seed": 43, "task_id": "stable-priority"}
+{"arm": "warm_raw", "call_outer_s": [16.581035375013016, 10.384210417003487], "public_verifier_s": [0.5745824999903562, 0.5493866660108324], "seed": 43, "task_id": "stable-priority"}
+{"arm": "direct_32b_repair", "call_outer_s": [9.434634541001287], "public_verifier_s": [0.5544093339995015], "seed": 44, "task_id": "stable-priority"}
+{"arm": "hybrid_traceback", "call_outer_s": [22.853476707998198], "public_verifier_s": [0.5678940000070725], "seed": 44, "task_id": "stable-priority"}
+{"arm": "warm_raw", "call_outer_s": [22.86271545800264], "public_verifier_s": [0.5581000829988625], "seed": 44, "task_id": "stable-priority"}
+{"arm": "direct_32b", "call_outer_s": [9.398642666987143], "public_verifier_s": [0.5540018750034506], "seed": 44, "task_id": "stable-priority"}
+{"arm": "direct_32b", "call_outer_s": [12.664154958009021], "public_verifier_s": [0.5855839579890016], "seed": 42, "task_id": "relative-path-merge"}
+{"arm": "direct_32b_repair", "call_outer_s": [12.673936082996079], "public_verifier_s": [0.5474240000039572], "seed": 42, "task_id": "relative-path-merge"}
+{"arm": "hybrid_traceback", "call_outer_s": [80.70855587499682, 12.63465858300333], "public_verifier_s": [0.5631958750018384, 0.5635048749973066], "seed": 42, "task_id": "relative-path-merge"}
+{"arm": "warm_raw", "call_outer_s": [64.25177520800207, 28.105486750006094], "public_verifier_s": [0.5620886659889948, 0.8952734170015901], "seed": 42, "task_id": "relative-path-merge"}
+{"arm": "direct_32b_repair", "call_outer_s": [18.740082874996006, 14.519227208002121], "public_verifier_s": [0.62364829199214, 0.5933265420026146], "seed": 43, "task_id": "relative-path-merge"}
+{"arm": "hybrid_traceback", "call_outer_s": [59.50931795799988, 18.329298333002953], "public_verifier_s": [0.5881699589954223, 0.6160863749973942], "seed": 43, "task_id": "relative-path-merge"}
+{"arm": "warm_raw", "call_outer_s": [59.53231858299114, 24.075758582999697], "public_verifier_s": [0.6778634170041187, 0.5765574999968521], "seed": 43, "task_id": "relative-path-merge"}
+{"arm": "direct_32b", "call_outer_s": [18.41392179200193], "public_verifier_s": [0.5993263340060366], "seed": 43, "task_id": "relative-path-merge"}
+{"arm": "hybrid_traceback", "call_outer_s": [73.42635983398941, 16.37068024999462], "public_verifier_s": [0.5708857499994338, 0.5828828340017935], "seed": 44, "task_id": "relative-path-merge"}
+{"arm": "warm_raw", "call_outer_s": [73.34194675000617, 28.620445041990024], "public_verifier_s": [0.5636346249957569, 0.5729971660039155], "seed": 44, "task_id": "relative-path-merge"}
+{"arm": "direct_32b", "call_outer_s": [16.74186408400419], "public_verifier_s": [0.5867242910026107], "seed": 44, "task_id": "relative-path-merge"}
+{"arm": "direct_32b_repair", "call_outer_s": [17.208591749993502, 57.81677849999687], "public_verifier_s": [0.582617250009207, 0.00010400000610388815], "seed": 44, "task_id": "relative-path-merge"}
+{"arm": "direct_32b_repair", "call_outer_s": [24.07760895800311, 29.878150167001877], "public_verifier_s": [0.5636904160055565, 0.5594739999942249], "seed": 42, "task_id": "cron-two-fields"}
+{"arm": "hybrid_traceback", "call_outer_s": [131.22163529199315, 21.046303665993037], "public_verifier_s": [0.577299458993366, 0.5622243329999037], "seed": 42, "task_id": "cron-two-fields"}
+{"arm": "warm_raw", "call_outer_s": [118.37074570800178, 30.012977124992176], "public_verifier_s": [0.5856020829960471, 0.6246979160059709], "seed": 42, "task_id": "cron-two-fields"}
+{"arm": "direct_32b", "call_outer_s": [21.557809833000647], "public_verifier_s": [0.5798570410115644], "seed": 42, "task_id": "cron-two-fields"}
+{"arm": "hybrid_traceback", "call_outer_s": [214.66360904100293, 25.800114665995352], "public_verifier_s": [0.0005360840004868805, 0.5682211249950342], "seed": 43, "task_id": "cron-two-fields"}
+{"arm": "warm_raw", "call_outer_s": [214.53067662499961, 33.67086974999984], "public_verifier_s": [0.0008295829902635887, 0.560745875001885], "seed": 43, "task_id": "cron-two-fields"}
+{"arm": "direct_32b", "call_outer_s": [26.333720875001745], "public_verifier_s": [0.5707887500029756], "seed": 43, "task_id": "cron-two-fields"}
+{"arm": "direct_32b_repair", "call_outer_s": [26.616162457998144, 28.539191749994643], "public_verifier_s": [0.5623647500033258, 0.5779006249940721], "seed": 43, "task_id": "cron-two-fields"}
+{"arm": "warm_raw", "call_outer_s": [214.53462845800095, 31.389832874992862], "public_verifier_s": [0.00034133400185965, 0.6709811249893392], "seed": 44, "task_id": "cron-two-fields"}
+{"arm": "direct_32b", "call_outer_s": [29.78887154199765], "public_verifier_s": [0.5860321660002228], "seed": 44, "task_id": "cron-two-fields"}
+{"arm": "direct_32b_repair", "call_outer_s": [30.129911958007142, 30.299892125010956], "public_verifier_s": [0.5814591249945806, 0.5754444170015631], "seed": 44, "task_id": "cron-two-fields"}
+{"arm": "hybrid_traceback", "call_outer_s": [214.49432387499837, 29.304292333006742], "public_verifier_s": [0.00039316700713243335, 0.5756143750040792], "seed": 44, "task_id": "cron-two-fields"}
+{"arm": "hybrid_traceback", "call_outer_s": [160.87248391700268, 21.693339208999532], "public_verifier_s": [0.5906928339973092, 0.5632699169946136], "seed": 42, "task_id": "lcs-edit-script"}
+{"arm": "warm_raw", "call_outer_s": [131.50280845799716, 29.77108308400784], "public_verifier_s": [0.6904841250070604, 0.5445328750065528], "seed": 42, "task_id": "lcs-edit-script"}
+{"arm": "direct_32b", "call_outer_s": [22.04187324999657], "public_verifier_s": [0.5804344579955796], "seed": 42, "task_id": "lcs-edit-script"}
+{"arm": "direct_32b_repair", "call_outer_s": [22.525788583006943, 19.8649177079933], "public_verifier_s": [0.6316756669984898, 0.5578390000009676], "seed": 42, "task_id": "lcs-edit-script"}
+{"arm": "warm_raw", "call_outer_s": [116.94417895800143, 46.61960962500598], "public_verifier_s": [0.7025225420075003, 0.6601923749985872], "seed": 43, "task_id": "lcs-edit-script"}
+{"arm": "direct_32b", "call_outer_s": [20.414574292008183], "public_verifier_s": [0.5692827089951606], "seed": 43, "task_id": "lcs-edit-script"}
+{"arm": "direct_32b_repair", "call_outer_s": [20.433694250008557, 24.41637633299979], "public_verifier_s": [0.5627807919954648, 0.5639201250014594], "seed": 43, "task_id": "lcs-edit-script"}
+{"arm": "hybrid_traceback", "call_outer_s": [116.9370646669995, 20.968166082995594], "public_verifier_s": [0.5544411669980036, 0.5585696659982204], "seed": 43, "task_id": "lcs-edit-script"}
+{"arm": "direct_32b", "call_outer_s": [20.976366374990903], "public_verifier_s": [0.6009910840075463], "seed": 44, "task_id": "lcs-edit-script"}
+{"arm": "direct_32b_repair", "call_outer_s": [21.473887125001056, 33.75933400000213], "public_verifier_s": [0.5821446250047302, 0.5833930000080727], "seed": 44, "task_id": "lcs-edit-script"}
+{"arm": "hybrid_traceback", "call_outer_s": [122.78331266700116, 24.215578457995434], "public_verifier_s": [0.6924835829995573, 0.5747283749951748], "seed": 44, "task_id": "lcs-edit-script"}
+{"arm": "warm_raw", "call_outer_s": [122.73327404199517, 36.503285375001724], "public_verifier_s": [0.5898857499996666, 0.671011999991606], "seed": 44, "task_id": "lcs-edit-script"}
+{"arm": "warm_raw", "call_outer_s": [121.96098512499884, 38.99647645899677], "public_verifier_s": [0.6860205410048366, 0.5834272919892101], "seed": 42, "task_id": "where-ast"}
+{"arm": "direct_32b", "call_outer_s": [37.07588904199656], "public_verifier_s": [0.5815489160013385], "seed": 42, "task_id": "where-ast"}
+{"arm": "direct_32b_repair", "call_outer_s": [36.92007283300336, 25.121131459003664], "public_verifier_s": [0.5584894160128897, 0.5670703749929089], "seed": 42, "task_id": "where-ast"}
+{"arm": "hybrid_traceback", "call_outer_s": [107.57127766699705, 35.836752041999716], "public_verifier_s": [0.5548109999945154, 0.5616130829876056], "seed": 42, "task_id": "where-ast"}
+{"arm": "direct_32b", "call_outer_s": [44.11703054199461], "public_verifier_s": [0.564566917004413], "seed": 43, "task_id": "where-ast"}
+{"arm": "direct_32b_repair", "call_outer_s": [44.21624554099981, 30.64705674999277], "public_verifier_s": [0.5686419589910656, 0.5678376249998109], "seed": 43, "task_id": "where-ast"}
+{"arm": "hybrid_traceback", "call_outer_s": [113.82132912499947, 43.13971416599816], "public_verifier_s": [0.5624341250077123, 0.5818578330072341], "seed": 43, "task_id": "where-ast"}
+{"arm": "warm_raw", "call_outer_s": [113.86657154200657, 32.13464608399954], "public_verifier_s": [0.5591548340016743, 0.5650809999933699], "seed": 43, "task_id": "where-ast"}
+{"arm": "direct_32b_repair", "call_outer_s": [54.12454945901118, 37.14606245800678], "public_verifier_s": [0.00013112500892020762, 0.5662852079985896], "seed": 44, "task_id": "where-ast"}
+{"arm": "hybrid_traceback", "call_outer_s": [115.32908141700318, 52.7963489160029], "public_verifier_s": [0.5611641659925226, 0.00012229199637658894], "seed": 44, "task_id": "where-ast"}
+{"arm": "warm_raw", "call_outer_s": [115.39138287499372, 35.04305008299707], "public_verifier_s": [0.6032226669922238, 0.5598302500002319], "seed": 44, "task_id": "where-ast"}
+{"arm": "direct_32b", "call_outer_s": [54.53325787499489], "public_verifier_s": [0.00012241600779816508], "seed": 44, "task_id": "where-ast"}
+{"arm": "direct_32b", "call_outer_s": [53.45422250000411], "public_verifier_s": [0.00011083300341852009], "seed": 42, "task_id": "strict-json-tree"}
+{"arm": "direct_32b_repair", "call_outer_s": [54.03112645800866, 27.262160957994638], "public_verifier_s": [0.00010570899758022279, 0.6322555000078864], "seed": 42, "task_id": "strict-json-tree"}
+{"arm": "hybrid_traceback", "call_outer_s": [227.8682972079987, 52.54217166600574], "public_verifier_s": [0.00037191700539551675, 0.00013066700194031], "seed": 42, "task_id": "strict-json-tree"}
+{"arm": "warm_raw", "call_outer_s": [214.77662974999112, 60.137423708001734], "public_verifier_s": [0.0006575419974979013, 0.00010299999848939478], "seed": 42, "task_id": "strict-json-tree"}
+{"arm": "direct_32b_repair", "call_outer_s": [34.753884250007104, 23.275102208004682], "public_verifier_s": [0.634567416011123, 0.5602791669953149], "seed": 43, "task_id": "strict-json-tree"}
+{"arm": "hybrid_traceback", "call_outer_s": [214.21257145900745, 33.5018898749986], "public_verifier_s": [0.0006733330083079636, 0.5607240829995135], "seed": 43, "task_id": "strict-json-tree"}
+{"arm": "warm_raw", "call_outer_s": [214.27252758399118, 60.22982937499182], "public_verifier_s": [0.00036904199805576354, 0.0001049999991664663], "seed": 43, "task_id": "strict-json-tree"}
+{"arm": "direct_32b", "call_outer_s": [34.70248208400153], "public_verifier_s": [0.5589471669954946], "seed": 43, "task_id": "strict-json-tree"}
+{"arm": "hybrid_traceback", "call_outer_s": [214.85909149999497, 31.13569091699901], "public_verifier_s": [0.0006812919891672209, 0.6521286250062985], "seed": 44, "task_id": "strict-json-tree"}
+{"arm": "warm_raw", "call_outer_s": [214.35909270901175, 59.922052041991265], "public_verifier_s": [0.0007163339905673638, 7.750000804662704e-05], "seed": 44, "task_id": "strict-json-tree"}
+{"arm": "direct_32b", "call_outer_s": [32.13054245800595], "public_verifier_s": [0.5737642500025686], "seed": 44, "task_id": "strict-json-tree"}
+{"arm": "direct_32b_repair", "call_outer_s": [31.65489170899673, 32.958813042001566], "public_verifier_s": [0.5848748749995138, 0.5700132079946343], "seed": 44, "task_id": "strict-json-tree"}
+{"arm": "direct_32b_repair", "call_outer_s": [22.465591291998862, 31.04473887498898], "public_verifier_s": [0.6666323750105221, 0.5766702910041204], "seed": 42, "task_id": "tiny-pattern"}
+{"arm": "hybrid_traceback", "call_outer_s": [109.13354408399027, 22.370105499998317], "public_verifier_s": [0.7045109999889974, 0.5565688329952536], "seed": 42, "task_id": "tiny-pattern"}
+{"arm": "warm_raw", "call_outer_s": [111.13888033299008, 25.771415874987724], "public_verifier_s": [0.5665796660032356, 10.192968207993545], "seed": 42, "task_id": "tiny-pattern"}
+{"arm": "direct_32b", "call_outer_s": [22.53551604200038], "public_verifier_s": [0.5693966249964433], "seed": 42, "task_id": "tiny-pattern"}
+{"arm": "hybrid_traceback", "call_outer_s": [107.63767350000853, 27.85720133400173], "public_verifier_s": [0.5552240840042941, 0.5698186660010833], "seed": 43, "task_id": "tiny-pattern"}
+{"arm": "warm_raw", "call_outer_s": [107.12306308299594, 21.734094290994108], "public_verifier_s": [0.5577449580014218, 0.5658932500082301], "seed": 43, "task_id": "tiny-pattern"}
+{"arm": "direct_32b", "call_outer_s": [28.31772983299743], "public_verifier_s": [0.5742112080042716], "seed": 43, "task_id": "tiny-pattern"}
+{"arm": "direct_32b_repair", "call_outer_s": [28.918779416999314, 32.03447683301056], "public_verifier_s": [0.5622517080046237, 0.5634707499993965], "seed": 43, "task_id": "tiny-pattern"}
+{"arm": "warm_raw", "call_outer_s": [111.87261320800462, 26.29989233300148], "public_verifier_s": [0.5561232090112753, 0.5845697089971509], "seed": 44, "task_id": "tiny-pattern"}
+{"arm": "direct_32b", "call_outer_s": [33.95893712500401], "public_verifier_s": [0.0011713749991031364], "seed": 44, "task_id": "tiny-pattern"}
+{"arm": "direct_32b_repair", "call_outer_s": [34.580374541998026, 12.609077417000663], "public_verifier_s": [0.00024175000726245344, 0.6331888330023503], "seed": 44, "task_id": "tiny-pattern"}
+{"arm": "hybrid_traceback", "call_outer_s": [111.8654360829969, 33.51847316599742], "public_verifier_s": [0.6840829590073554, 0.0002845419949153438], "seed": 44, "task_id": "tiny-pattern"}
+{"arm": "hybrid_traceback", "call_outer_s": [54.84187612499227, 20.145409542004927], "public_verifier_s": [0.686601666995557, 0.5683233340096194], "seed": 42, "task_id": "weighted-path-ties"}
+{"arm": "warm_raw", "call_outer_s": [42.87706066700048, 27.48440791699977], "public_verifier_s": [0.5811338750063442, 0.5849536250025267], "seed": 42, "task_id": "weighted-path-ties"}
+{"arm": "direct_32b", "call_outer_s": [20.60585708299186], "public_verifier_s": [0.5936643330060178], "seed": 42, "task_id": "weighted-path-ties"}
+{"arm": "direct_32b_repair", "call_outer_s": [20.769667875007144, 17.516863374999957], "public_verifier_s": [0.5687698749970878, 0.5619003339961637], "seed": 42, "task_id": "weighted-path-ties"}
+{"arm": "warm_raw", "call_outer_s": [53.12947862500732, 31.450852334004594], "public_verifier_s": [0.5711879579903325, 0.5883381249877857], "seed": 43, "task_id": "weighted-path-ties"}
+{"arm": "direct_32b", "call_outer_s": [23.96824016699975], "public_verifier_s": [0.5615570410009241], "seed": 43, "task_id": "weighted-path-ties"}
+{"arm": "direct_32b_repair", "call_outer_s": [24.080018209002446, 32.367191333993105], "public_verifier_s": [0.560145833005663, 0.5846460000029765], "seed": 43, "task_id": "weighted-path-ties"}
+{"arm": "hybrid_traceback", "call_outer_s": [52.58572329199524, 21.14470370899653], "public_verifier_s": [0.556064125004923, 0.5652026669995394], "seed": 43, "task_id": "weighted-path-ties"}
+{"arm": "direct_32b", "call_outer_s": [24.89799124999263], "public_verifier_s": [0.5618929580086842], "seed": 44, "task_id": "weighted-path-ties"}
+{"arm": "direct_32b_repair", "call_outer_s": [24.930460875009885, 28.46215974999359], "public_verifier_s": [0.562939292009105, 0.5602012089948403], "seed": 44, "task_id": "weighted-path-ties"}
+{"arm": "hybrid_traceback", "call_outer_s": [42.51883225000347, 20.9523264580057], "public_verifier_s": [0.5420890000095824, 0.5621905839943793], "seed": 44, "task_id": "weighted-path-ties"}
+{"arm": "warm_raw", "call_outer_s": [42.4959993329976, 27.52503366699966], "public_verifier_s": [0.5606861670094077, 0.5664406249998137], "seed": 44, "task_id": "weighted-path-ties"}
+{"arm": "warm_raw", "call_outer_s": [83.02526104199933, 22.198663583010784], "public_verifier_s": [0.6806686250056373, 0.6399548750050599], "seed": 42, "task_id": "calendar-free-slots"}
+{"arm": "direct_32b", "call_outer_s": [20.33180612498836], "public_verifier_s": [0.5783473750052508], "seed": 42, "task_id": "calendar-free-slots"}
+{"arm": "direct_32b_repair", "call_outer_s": [20.88905320900085, 30.718191042004037], "public_verifier_s": [0.5844135410006857, 0.6218469169980381], "seed": 42, "task_id": "calendar-free-slots"}
+{"arm": "hybrid_traceback", "call_outer_s": [59.145220999998855, 20.132284042003448], "public_verifier_s": [0.5528071670123609, 0.5586770420050016], "seed": 42, "task_id": "calendar-free-slots"}
+{"arm": "direct_32b", "call_outer_s": [22.63808699999936], "public_verifier_s": [0.615465791997849], "seed": 43, "task_id": "calendar-free-slots"}
+{"arm": "direct_32b_repair", "call_outer_s": [22.834641834007925, 28.034290458992473], "public_verifier_s": [0.5611499579972588, 0.5565871660073753], "seed": 43, "task_id": "calendar-free-slots"}
+{"arm": "hybrid_traceback", "call_outer_s": [56.27408524999919, 22.602642291996744], "public_verifier_s": [0.5771358329948271, 0.5621305419917917], "seed": 43, "task_id": "calendar-free-slots"}
+{"arm": "warm_raw", "call_outer_s": [56.95573437499115, 30.826734292000765], "public_verifier_s": [0.5603827499871841, 0.5521066670044092], "seed": 43, "task_id": "calendar-free-slots"}
+{"arm": "direct_32b_repair", "call_outer_s": [26.549183499999344, 31.24557724999613], "public_verifier_s": [0.5823260420002043, 0.5755223750020377], "seed": 44, "task_id": "calendar-free-slots"}
+{"arm": "hybrid_traceback", "call_outer_s": [66.11316383400117, 25.83458833300392], "public_verifier_s": [0.5605547089944594, 0.5676192920072936], "seed": 44, "task_id": "calendar-free-slots"}
+{"arm": "warm_raw", "call_outer_s": [66.148183917001, 24.17764187499415], "public_verifier_s": [0.5755838750046678, 0.5685375000030035], "seed": 44, "task_id": "calendar-free-slots"}
+{"arm": "direct_32b", "call_outer_s": [26.306297167000594], "public_verifier_s": [0.5824542909977026], "seed": 44, "task_id": "calendar-free-slots"}

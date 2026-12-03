@@ -498,3 +498,11 @@ add("hard","calendar-free-slots","free(busy, low, high, duration) -> list[tuple[
 
 TASKS=(*LEGACY,*NEW)
 assert len(TASKS)==len({t.name for t in TASKS})==40
+
+
+def hidden_task(public_task):
+    """Return a separate grading-only task; the public fixture remains unchanged."""
+    from dataclasses import replace
+    from benchmarks.coding_tasks_p3_hidden import HIDDEN_TESTS
+
+    return replace(public_task, tests=HIDDEN_TESTS[public_task.name], regressions=())

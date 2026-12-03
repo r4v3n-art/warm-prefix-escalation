@@ -42,3 +42,25 @@ def test_stub_ignores_pytest_memory_addresses():
         failure={"status":"failure","message":f"AssertionError: assert 1 is None\n + where get = <Cache object at {address}>.get"}
         return failure_stub(t,0,Verdict("test_failed",5,6,1,{expected:failure},""))
     assert stub("0xABCDEF")==stub("0x6969")
+
+
+def test_candidate_memory_kill_is_scored_but_unattributed_kill_is_not(monkeypatch):
+    import json
+    from subprocess import CompletedProcess
+    from types import SimpleNamespace
+    import benchmarks.coding_verifier as verifier
+    from experiments.paper3.exp_e2_v2 import checked_grade
+    import pytest
+
+    task = SimpleNamespace(tests=[("a", "assert True")], suite="def test_a(): pass")
+    report = {"rc": -9, "xml": "", "output": "", "millis": 10.0}
+    monkeypatch.setattr(verifier, "invoke", lambda *args: CompletedProcess(
+        args, 0, json.dumps(report), ""))
+    with pytest.raises(RuntimeError, match="infrastructure failed"):
+        checked_grade(verifier.verify(task, "pass"), "Public")
+
+    report["resource_error"] = "candidate_memory_limit"
+    grade = checked_grade(verifier.verify(task, "pass"), "Public")
+    assert grade.status == "resource_limit"
+    assert grade.error_type == "candidate_memory_limit"
+    assert not grade.full_pass and grade.passed == 0 and grade.total == 1

@@ -24,6 +24,7 @@ class Verdict:
     millis: float
     tests: dict
     output: str
+    error_type: str | None = None
 
     @property
     def full_pass(self):
@@ -55,15 +56,23 @@ def verifier_image():
 
 
 INNER = r"""
-import json, os, subprocess, sys, tempfile, time
+import json, os, signal, subprocess, sys, tempfile, time
 from pathlib import Path
 request=json.load(sys.stdin)
+def oom_kills():
+    # Read the container cgroup, not process RSS or a heuristic based on SIGKILL.
+    try:
+        return int(dict(line.split() for line in
+                        Path("/sys/fs/cgroup/memory.events").read_text().splitlines())["oom_kill"])
+    except (OSError, ValueError, KeyError):
+        return None
 os.environ.update(PYTEST_DISABLE_PLUGIN_AUTOLOAD="1", PYTHONDONTWRITEBYTECODE="1",
                   PYTHONHASHSEED="0", PYTEST_ADDOPTS="")
 with tempfile.TemporaryDirectory(dir="/tmp") as work:
     root=Path(work); os.environ.update(HOME=work,TMPDIR=work)
     (root/"solution.py").write_text(request["source"])
     (root/"test_solution.py").write_text(request["suite"])
+    before=oom_kills()
     start=time.perf_counter()
     try:
         r=subprocess.run(["pytest","-q","--tb=short","-p","no:cacheprovider","--junitxml=pytest.xml","test_solution.py"],
@@ -72,9 +81,12 @@ with tempfile.TemporaryDirectory(dir="/tmp") as work:
     except subprocess.TimeoutExpired:
         report={"rc":124,"xml":"","output":""}
     else:
+        after=oom_kills()
         f=root/"pytest.xml"
         report={"rc":r.returncode,"xml":f.read_text()[:1000000] if f.exists() else "",
                 "output":r.stdout[-16000:]}
+        if r.returncode == -signal.SIGKILL and before is not None and after is not None and after > before:
+            report["resource_error"]="candidate_memory_limit"
     report["millis"]=(time.perf_counter()-start)*1000
 print(json.dumps(report))
 """
@@ -146,6 +158,10 @@ def verify(task, src):
     if result.returncode:
         raise RuntimeError(f"isolated runner failed ({result.returncode}): {result.stderr[-3000:]}")
     output=json.loads(result.stdout)
+    if output["rc"] == -9 and output.get("resource_error") == "candidate_memory_limit":
+        return Verdict("resource_limit",0,total,output["millis"],{},
+                       "Candidate execution exceeded the isolated verifier memory limit.",
+                       "candidate_memory_limit")
     if output["rc"]==124:
         return Verdict("timeout",0,total,output["millis"],{},"")
     try:

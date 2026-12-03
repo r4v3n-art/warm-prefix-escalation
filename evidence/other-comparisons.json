@@ -8362,8 +8362,546 @@
     }
   ],
   "E3 replay": {
-    "1": {},
-    "4": {}
+    "1": {
+      "schema": [
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.3662338340072893,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0009986,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "latest-invoice",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.0710226250230335,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0009836,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "board-meeting",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.059157582989428,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0009676,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "consent-export",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.120970291958656,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0009756,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "record-precision",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.6152002080343664,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0010096,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "shift-change",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": false,
+          "direct_active_s_if_skipped": 0.0,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": false,
+          "task": "shipment-list",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 1.9019222920178436,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0009686,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "eligibility-grid",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 1.9207541659707204,
+          "direct_correct": false,
+          "direct_usd_if_skipped": 0.0009546,
+          "mixed_correct": false,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": false,
+          "task": "inventory-net",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 3.5769386250176467,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0010655999999999999,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "vehicle-log",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.352299124991987,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0010036,
+          "mixed_correct": false,
+          "replaced_correct_direct_with_wrong": true,
+          "small_correct": false,
+          "task": "camera-rules",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.2923762919963337,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0009796,
+          "mixed_correct": false,
+          "replaced_correct_direct_with_wrong": true,
+          "small_correct": false,
+          "task": "role-conflicts",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": false,
+          "direct_active_s_if_skipped": 0.0,
+          "direct_correct": false,
+          "direct_usd_if_skipped": 0.0,
+          "mixed_correct": false,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": false,
+          "task": "only-latest-signed",
+          "unnecessary_escalation": false
+        }
+      ],
+      "schema+source": [
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.3662338340072893,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0009986,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "latest-invoice",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.0710226250230335,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0009836,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "board-meeting",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.059157582989428,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0009676,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "consent-export",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": false,
+          "direct_active_s_if_skipped": 0.0,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "record-precision",
+          "unnecessary_escalation": true
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.6152002080343664,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0010096,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "shift-change",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": false,
+          "direct_active_s_if_skipped": 0.0,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": false,
+          "task": "shipment-list",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 1.9019222920178436,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0009686,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "eligibility-grid",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": false,
+          "direct_active_s_if_skipped": 0.0,
+          "direct_correct": false,
+          "direct_usd_if_skipped": 0.0,
+          "mixed_correct": false,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": false,
+          "task": "inventory-net",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 3.5769386250176467,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0010655999999999999,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "vehicle-log",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": false,
+          "direct_active_s_if_skipped": 0.0,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": false,
+          "task": "camera-rules",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": false,
+          "direct_active_s_if_skipped": 0.0,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": false,
+          "task": "role-conflicts",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": false,
+          "direct_active_s_if_skipped": 0.0,
+          "direct_correct": false,
+          "direct_usd_if_skipped": 0.0,
+          "mixed_correct": false,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": false,
+          "task": "only-latest-signed",
+          "unnecessary_escalation": false
+        }
+      ]
+    },
+    "4": {
+      "schema": [
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.6333870419766754,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0009986,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "latest-invoice",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.2404443330015056,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0009836,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "board-meeting",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.3498127920320258,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0009676,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "consent-export",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.363108708988875,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0009756,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "record-precision",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.883258707995992,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0010096,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "shift-change",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": false,
+          "direct_active_s_if_skipped": 0.0,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": false,
+          "task": "shipment-list",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.1326361669925973,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0009686,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "eligibility-grid",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.186657166981604,
+          "direct_correct": false,
+          "direct_usd_if_skipped": 0.0009546,
+          "mixed_correct": false,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": false,
+          "task": "inventory-net",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 3.814918124990072,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0010655999999999999,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "vehicle-log",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.3800747499917634,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0010036,
+          "mixed_correct": false,
+          "replaced_correct_direct_with_wrong": true,
+          "small_correct": false,
+          "task": "camera-rules",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.4597640830324963,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0009796,
+          "mixed_correct": false,
+          "replaced_correct_direct_with_wrong": true,
+          "small_correct": false,
+          "task": "role-conflicts",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": false,
+          "direct_active_s_if_skipped": 0.0,
+          "direct_correct": false,
+          "direct_usd_if_skipped": 0.0,
+          "mixed_correct": false,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": false,
+          "task": "only-latest-signed",
+          "unnecessary_escalation": false
+        }
+      ],
+      "schema+source": [
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.6333870419766754,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0009986,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "latest-invoice",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.2404443330015056,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0009836,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "board-meeting",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.3498127920320258,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0009676,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "consent-export",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": false,
+          "direct_active_s_if_skipped": 0.0,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "record-precision",
+          "unnecessary_escalation": true
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.883258707995992,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0010096,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "shift-change",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": false,
+          "direct_active_s_if_skipped": 0.0,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": false,
+          "task": "shipment-list",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 2.1326361669925973,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0009686,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "eligibility-grid",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": false,
+          "direct_active_s_if_skipped": 0.0,
+          "direct_correct": false,
+          "direct_usd_if_skipped": 0.0,
+          "mixed_correct": false,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": false,
+          "task": "inventory-net",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": true,
+          "direct_active_s_if_skipped": 3.814918124990072,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0010655999999999999,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": true,
+          "task": "vehicle-log",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": false,
+          "direct_active_s_if_skipped": 0.0,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": false,
+          "task": "camera-rules",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": false,
+          "direct_active_s_if_skipped": 0.0,
+          "direct_correct": true,
+          "direct_usd_if_skipped": 0.0,
+          "mixed_correct": true,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": false,
+          "task": "role-conflicts",
+          "unnecessary_escalation": false
+        },
+        {
+          "accepted": false,
+          "direct_active_s_if_skipped": 0.0,
+          "direct_correct": false,
+          "direct_usd_if_skipped": 0.0,
+          "mixed_correct": false,
+          "replaced_correct_direct_with_wrong": false,
+          "small_correct": false,
+          "task": "only-latest-signed",
+          "unnecessary_escalation": false
+        }
+      ]
+    }
   },
   "Reverse E": [
     {
